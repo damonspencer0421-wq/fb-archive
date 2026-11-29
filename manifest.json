@@ -164301,6 +164301,22 @@
   "video_ready": false,
   "year": 2021
  },
+ "9352b8ced87c": {
+  "category": "Bakeries",
+  "credit": "Own work",
+  "date": "24 December 2006\u00a0(according to Exif data)",
+  "description": "crowded bakery in Sainte Radegonde before Christmas",
+  "era": "modern_event",
+  "license": "CC0",
+  "orig_height": 1200,
+  "orig_width": 1600,
+  "page": "growing-up-italian",
+  "path": "images/growing-up-italian/9352b8ced87c.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Crowded_bakery_in_Sainte_Radegonde_before_Christmas.jpg",
+  "title": "File:Crowded bakery in Sainte Radegonde before Christmas.jpg",
+  "video_ready": false,
+  "year": 2006
+ },
  "9358181ec128": {
   "category": "New Orleans",
   "credit": "http://loc.gov/pictures/item/LA0051/",
@@ -220027,6 +220043,22 @@
   "title": "File:LouisianaPurchaseConventionFrenchCopyLastPage.jpg",
   "video_ready": false,
   "year": 1803
+ },
+ "c61f939435c6": {
+  "category": "Bakeries",
+  "credit": "Own work",
+  "date": "2026-11-28 12:32:37",
+  "description": "The exterior of Ben's Bread Co. in Phinney Ridge, long-exposure shot",
+  "era": "site_today",
+  "license": "CC0",
+  "orig_height": 1576,
+  "orig_width": 3299,
+  "page": "growing-up-italian",
+  "path": "images/growing-up-italian/c61f939435c6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bens_Breads_-_Long_Exposure.jpg",
+  "title": "File:Bens Breads - Long Exposure.jpg",
+  "video_ready": true,
+  "year": 2026
  },
  "c6306649cf3d": {
   "category": "Texas State Capitol",

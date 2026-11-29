@@ -484,14 +484,14 @@
   "wrong_license": 0
  },
  "Bakeries": {
-  "already_had": 52,
+  "already_had": 50,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 2,
   "page": "growing-up-italian",
   "too_small": 27,
-  "video_ready": 0,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "Banks in Texas": {
@@ -2552,11 +2552,11 @@
   "wrong_license": 0
  },
  "March on Washington for Jobs and Freedom": {
-  "already_had": 59,
+  "already_had": 60,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "black-unearthed",
   "too_small": 20,
   "video_ready": 0,
@@ -4160,6 +4160,6 @@
  "_era_video_ready": {
   "historical": 4423,
   "modern_event": 4757,
-  "site_today": 2672
+  "site_today": 2673
  }
 }
