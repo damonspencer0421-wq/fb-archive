@@ -418,11 +418,11 @@
   "wrong_license": 0
  },
  "Appalachian music": {
-  "already_had": 54,
+  "already_had": 53,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "appalachia",
   "too_small": 25,
   "video_ready": 0,
@@ -484,14 +484,14 @@
   "wrong_license": 0
  },
  "Bakeries": {
-  "already_had": 50,
+  "already_had": 52,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 2,
+  "kept": 0,
   "page": "growing-up-italian",
   "too_small": 27,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Banks in Texas": {
@@ -1507,14 +1507,14 @@
   "wrong_license": 0
  },
  "Farm Security Administration": {
-  "already_had": 74,
+  "already_had": 71,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 4,
   "page": "georgia",
-  "too_small": 6,
-  "video_ready": 0,
+  "too_small": 5,
+  "video_ready": 4,
   "wrong_license": 0
  },
  "Farm Security Administration photographs by Russell Lee": {
@@ -1661,14 +1661,14 @@
   "wrong_license": 0
  },
  "Fort Worth, Texas": {
-  "already_had": 62,
+  "already_had": 47,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 19,
   "page": "lonestar-legacy",
-  "too_small": 18,
-  "video_ready": 0,
+  "too_small": 14,
+  "video_ready": 19,
   "wrong_license": 0
  },
  "Forts in Texas": {
@@ -1894,12 +1894,12 @@
  "Hangars in the United States": {
   "already_had": 30,
   "book_scan": 0,
-  "candidates": 47,
+  "candidates": 50,
   "exists": true,
-  "kept": 0,
+  "kept": 2,
   "page": "texas-stand-up",
-  "too_small": 17,
-  "video_ready": 0,
+  "too_small": 18,
+  "video_ready": 2,
   "wrong_license": 0
  },
  "Harlem Renaissance": {
@@ -2420,14 +2420,14 @@
   "wrong_license": 0
  },
  "Logging in the United States": {
-  "already_had": 47,
+  "already_had": 45,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 2,
   "page": "appalachia",
   "too_small": 33,
-  "video_ready": 0,
+  "video_ready": 2,
   "wrong_license": 0
  },
  "Lonnie Johnson (inventor)": {
@@ -3179,13 +3179,13 @@
   "wrong_license": 0
  },
  "Photographs by Walker Evans": {
-  "already_had": 52,
+  "already_had": 51,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "alabama",
-  "too_small": 27,
+  "too_small": 28,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -3643,9 +3643,9 @@
  "Sojourner Truth": {
   "already_had": 34,
   "book_scan": 0,
-  "candidates": 69,
+  "candidates": 70,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "black-unearthed",
   "too_small": 31,
   "video_ready": 0,
@@ -4158,8 +4158,8 @@
   "wrong_license": 0
  },
  "_era_video_ready": {
-  "historical": 4423,
-  "modern_event": 4757,
-  "site_today": 2673
+  "historical": 4429,
+  "modern_event": 4776,
+  "site_today": 2675
  }
 }
