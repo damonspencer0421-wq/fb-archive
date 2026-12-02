@@ -101747,6 +101747,22 @@
   "video_ready": true,
   "year": 1938
  },
+ "5b14d98acf5b": {
+  "category": "Palermo",
+  "credit": "Cartographic base: Natural Earth 1:10m land polygons (public domain). Stations and branching units: FCC DA 93-908, \u00a7 3 and footnote 4, \u00a7 11, and Common Language Location Identifier register, p. 176, entries R0801\u2013R0804. Gran Canaria: Submarine Cable Almanac, issue 31, p. 86. In-service date and extent: FCC DA 20-714, p. 2.",
+  "date": "2026-12-01",
+  "description": "Bilingual map of the six landing stations of the COLUMBUS II transatlantic fibre-optic system as it entered service on 1 October 1994. It marks the approximate locations of Canc\u00fan, West Palm Beach, Magens Bay, Sardina (Gran Canaria), Funchal and Palermo. The diagram follows paragraph 11 of FCC licence DA 93-908 and the CLLI engineering register: Sardina connects to the first branching unit, and Fu",
+  "era": "site_today",
+  "license": "CC0",
+  "orig_height": 1571,
+  "orig_width": 2467,
+  "page": "growing-up-italian",
+  "path": "images/growing-up-italian/5b14d98acf5b.png",
+  "source": "https://commons.wikimedia.org/wiki/File:COLUMBUS_II_%E2%80%93_Six_landing_stations_and_cable_branches_(1994_fibre-optic_system).png",
+  "title": "File:COLUMBUS II \u2013 Six landing stations and cable branches (1994 fibre-optic system).png",
+  "video_ready": false,
+  "year": 1994
+ },
  "5b1877b14e9b": {
   "category": "Nuclear weapon test sites of the United States",
   "credit": "Own work",
@@ -130684,6 +130700,22 @@
   "video_ready": true,
   "year": 1896
  },
+ "75354eb8ed8a": {
+  "category": "San Antonio, Texas",
+  "credit": "The Witte Museum",
+  "date": "c. early 1880s",
+  "description": "View of the San Antonio River by Ida Weisselberg Hadra, oil on canvas, The Witte Museum",
+  "era": "historical",
+  "license": "Public domain",
+  "orig_height": 1536,
+  "orig_width": 1933,
+  "page": "lonestar-legacy",
+  "path": "images/lonestar-legacy/75354eb8ed8a.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:View_of_the_San_Antonio_River_by_Ida_Weisselberg_Hadra,_The_Witte_Museum.jpg",
+  "title": "File:View of the San Antonio River by Ida Weisselberg Hadra, The Witte Museum.jpg",
+  "video_ready": false,
+  "year": null
+ },
  "7535aca2a121": {
   "category": "History of Galveston, Texas",
   "credit": "This file was contributed to Wikimedia Commons by Abilene Library Consortium as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner The Portal to Texas History.\nRecord in source catalog\nDPLA identifier: c91bde03b77771067044ad2ed8ab26fa\nAbilene Library Consortium identifier: https://texashistory.unt.edu/ark:/67531/metapth463903/",
@@ -136842,6 +136874,22 @@
   "title": "File:Part of the Staffordshire Hoard (44317705744).jpg",
   "video_ready": true,
   "year": 2018
+ },
+ "7a2f84108925": {
+  "category": "General stores",
+  "credit": "Own work",
+  "date": "Taken in\u00a0November 2026",
+  "description": "Mostly non-food general store -\u00c1llom\u00e1s Street, T\u00f6k\u00f6l, Csepel Island, Pest County, Hungary.",
+  "era": "modern_event",
+  "license": "CC BY-SA 4.0",
+  "orig_height": 1373,
+  "orig_width": 2012,
+  "page": "lonestar-legacy",
+  "path": "images/lonestar-legacy/7a2f84108925.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Aradastrasse_und_%C3%81llom%C3%A1sstrasse_Ecke,_2026_T%C3%B6k%C3%B6l.jpg",
+  "title": "File:Aradastrasse und \u00c1llom\u00e1sstrasse Ecke, 2026 T\u00f6k\u00f6l.jpg",
+  "video_ready": false,
+  "year": 2026
  },
  "7a301f5b3a03": {
   "category": "Buchanan Dam",

@@ -418,11 +418,11 @@
   "wrong_license": 0
  },
  "Appalachian music": {
-  "already_had": 53,
+  "already_had": 54,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "appalachia",
   "too_small": 25,
   "video_ready": 0,
@@ -1507,14 +1507,14 @@
   "wrong_license": 0
  },
  "Farm Security Administration": {
-  "already_had": 71,
+  "already_had": 75,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 4,
+  "kept": 0,
   "page": "georgia",
   "too_small": 5,
-  "video_ready": 4,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Farm Security Administration photographs by Russell Lee": {
@@ -1661,14 +1661,14 @@
   "wrong_license": 0
  },
  "Fort Worth, Texas": {
-  "already_had": 47,
+  "already_had": 66,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 19,
+  "kept": 0,
   "page": "lonestar-legacy",
   "too_small": 14,
-  "video_ready": 19,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Forts in Texas": {
@@ -1738,11 +1738,11 @@
   "wrong_license": 0
  },
  "General stores": {
-  "already_had": 40,
+  "already_had": 39,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "lonestar-legacy",
   "too_small": 40,
   "video_ready": 0,
@@ -1892,14 +1892,14 @@
   "wrong_license": 0
  },
  "Hangars in the United States": {
-  "already_had": 30,
+  "already_had": 32,
   "book_scan": 0,
   "candidates": 50,
   "exists": true,
-  "kept": 2,
+  "kept": 0,
   "page": "texas-stand-up",
   "too_small": 18,
-  "video_ready": 2,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Harlem Renaissance": {
@@ -2112,13 +2112,13 @@
   "wrong_license": 0
  },
  "Huntsville, Alabama": {
-  "already_had": 63,
+  "already_had": 62,
   "book_scan": 1,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "alabama",
-  "too_small": 16,
+  "too_small": 17,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -2420,14 +2420,14 @@
   "wrong_license": 0
  },
  "Logging in the United States": {
-  "already_had": 45,
+  "already_had": 47,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 2,
+  "kept": 0,
   "page": "appalachia",
   "too_small": 33,
-  "video_ready": 2,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Lonnie Johnson (inventor)": {
@@ -3025,11 +3025,11 @@
   "wrong_license": 0
  },
  "Palermo": {
-  "already_had": 73,
+  "already_had": 72,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "growing-up-italian",
   "too_small": 6,
   "video_ready": 0,
@@ -3443,13 +3443,13 @@
   "wrong_license": 0
  },
  "San Antonio, Texas": {
-  "already_had": 70,
+  "already_had": 68,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "lonestar-legacy",
-  "too_small": 10,
+  "too_small": 11,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -3641,11 +3641,11 @@
   "wrong_license": 0
  },
  "Sojourner Truth": {
-  "already_had": 34,
+  "already_had": 35,
   "book_scan": 0,
   "candidates": 70,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "black-unearthed",
   "too_small": 31,
   "video_ready": 0,
