@@ -1541,6 +1541,22 @@
   "video_ready": false,
   "year": 1909
  },
+ "014c3723be01": {
+  "category": "Red River War",
+  "credit": "Library of Congress\n\nCatalog: https://lccn.loc.gov/2014693268\nImage download: https://cdn.loc.gov/service/pnp/ggbain/13200/13294v.jpg\nOriginal url: https://www.loc.gov/pictures/item/2014693268/",
+  "date": "1910",
+  "description": "Title: Gen. Nelson Miles\nAbstract/medium: 1 negative\u00a0: glass\u00a0; 5 x 7 in. or smaller.",
+  "era": "historical",
+  "license": "Public domain",
+  "orig_height": 4206,
+  "orig_width": 5196,
+  "page": "texas-frontier-files",
+  "path": "images/texas-frontier-files/014c3723be01.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Gen._Nelson_Miles_LCCN2014693268.jpg",
+  "title": "File:Gen. Nelson Miles LCCN2014693268.jpg",
+  "video_ready": true,
+  "year": 1910
+ },
  "014deb17c840": {
   "category": "Celtic crosses",
   "credit": "BALLYBRICKEN CHURCH AND CHURCHYARD IN WATERFORD [MOST HOLY TRINITY WITHOUT]-155308",
@@ -86172,6 +86188,22 @@
   "video_ready": true,
   "year": 2020
  },
+ "4c94074e43ae": {
+  "category": "Cemeteries in Texas",
+  "credit": "Own work",
+  "date": "Taken on\u00a02 December 2026, 13:19:21",
+  "description": "Alta Vista Cemetery in Bastrop, Texas, United States.",
+  "era": "site_today",
+  "license": "CC BY 4.0",
+  "orig_height": 2000,
+  "orig_width": 3000,
+  "page": "lonestar-legacy",
+  "path": "images/lonestar-legacy/4c94074e43ae.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Alta_Vista_Cemetery_Bastrop_Texas_2026.jpg",
+  "title": "File:Alta Vista Cemetery Bastrop Texas 2026.jpg",
+  "video_ready": true,
+  "year": 2026
+ },
  "4c9531dc9b74": {
   "category": "Caves of Kentucky",
   "credit": "Anastomoses (Joppa Member, Ste. Genevieve Limestone, Middle Mississippian; Crystal Onyx Cave, near Cave City, Kentucky, USA) 2",
@@ -98608,6 +98640,22 @@
   "source": "https://commons.wikimedia.org/wiki/File:Dorothea_Lange_-_Unemployed_lumber_02.tif",
   "title": "File:Dorothea Lange - Unemployed lumber 02.tif",
   "year": 1939
+ },
+ "5856d3f467a2": {
+  "category": "Cemeteries in Texas",
+  "credit": "Own work",
+  "date": "Taken on\u00a02 December 2026, 14:13:46",
+  "description": "The Lower Cedar Creek Cemetery in Cedar Creek, Texas in southwestern Bastrop County. Texas, United States. The cemetery is maintained by the Cedar Creek Cemetery Association.",
+  "era": "site_today",
+  "license": "CC BY 4.0",
+  "orig_height": 2000,
+  "orig_width": 3556,
+  "page": "lonestar-legacy",
+  "path": "images/lonestar-legacy/5856d3f467a2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Lower_Cedar_Creek_Cemetery_Bastrop_County_Texas_2026.jpg",
+  "title": "File:Lower Cedar Creek Cemetery Bastrop County Texas 2026.jpg",
+  "video_ready": true,
+  "year": 2026
  },
  "585942b9e8e2": {
   "category": "Huntsville, Alabama",
@@ -118483,6 +118531,22 @@
   "video_ready": true,
   "year": 2009
  },
+ "69ca8c164991": {
+  "category": "Roadside attractions in the United States",
+  "credit": "Own work",
+  "date": "2022-09-10 18:43:03",
+  "description": "10-foot-tall concrete egg celebrating Mentone, Indiana as \"the egg basket of the Midwest\"",
+  "era": "modern_event",
+  "license": "CC BY-SA 4.0",
+  "orig_height": 215,
+  "orig_width": 1502,
+  "page": "lonestar-legacy",
+  "path": "images/lonestar-legacy/69ca8c164991.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mentone_Indiana_banner.jpg",
+  "title": "File:Mentone Indiana banner.jpg",
+  "video_ready": false,
+  "year": 2022
+ },
  "69cf9a1765ce": {
   "category": "Jacob Riis",
   "credit": "Own work",
@@ -119836,6 +119900,22 @@
   "title": "File:Savannah river street.jpg",
   "video_ready": false,
   "year": 2005
+ },
+ "6af2b425f577": {
+  "category": "Vikings",
+  "credit": "Own work",
+  "date": "2026-09-10 10:14:27",
+  "description": "A bronze statue of ancient Viking Norse Ice Queen and Goddess Skadi in 'The Viking Gift Shop' in Olden, Norway.",
+  "era": "modern_event",
+  "license": "CC BY-SA 4.0",
+  "orig_height": 2592,
+  "orig_width": 1944,
+  "page": "anglo-saxon",
+  "path": "images/anglo-saxon/6af2b425f577.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:A_beautiful_bronze_statue_of_ancient_Viking_Norse_Ice_Queen_and_Goddess_Skadi_in_%27The_Viking_Gift_Shop%27_in_Olden,_Norway.jpg",
+  "title": "File:A beautiful bronze statue of ancient Viking Norse Ice Queen and Goddess Skadi in 'The Viking Gift Shop' in Olden, Norway.jpg",
+  "video_ready": false,
+  "year": 2026
  },
  "6af2f9024bba": {
   "category": "Airship hangars in the United States",
@@ -124291,6 +124371,22 @@
   "title": "File:Taxidermied grizzly bear and customer.jpg",
   "video_ready": true,
   "year": 2024
+ },
+ "6f598a8d30fe": {
+  "category": "Tampa, Florida",
+  "credit": "Page 20 of File:Suniland - Volume 1, No. 2 (November 1924).djvu (printed page 17), cropped from the page scan; originally Internet Archive scan of the University of South Florida Libraries copy.",
+  "date": "1924-11",
+  "description": "Black-and-white pen-and-ink drawing of a city skyline of tall and low buildings along a river with a bridge, a pier and two boats, and a large building with several towers and domes at right, under the lettering \"TAMPA\". From Suniland vol. 1, no. 2 (November 1924), p. 17, the heading of the article \"A Narrative History of Tampa and the Tampa Bay Section\" by Frank G. Heaton. No caption is printed.",
+  "era": "historical",
+  "license": "Public domain",
+  "orig_height": 295,
+  "orig_width": 1786,
+  "page": "florida",
+  "path": "images/florida/6f598a8d30fe.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Tampa_skyline_heading_with_the_lettering_TAMPA_(Suniland,_November_1924).jpg",
+  "title": "File:Tampa skyline heading with the lettering TAMPA (Suniland, November 1924).jpg",
+  "video_ready": false,
+  "year": 1924
  },
  "6f5ca3f0f4ab": {
   "category": "Bunkers in the United States",
@@ -169474,6 +169570,22 @@
   "video_ready": true,
   "year": 2016
  },
+ "97a9f3bfa603": {
+  "category": "Airships",
+  "credit": "LE VOL NATUREL ET LE VOL ARTIFICIEL / par sir Hiram S. MAXIM\u00a0; traduit par le lt-colonel G. Espitallier \n\u00c9diteur \u00a0:  H. Dunod et E. Pinat (Paris) \nDate d'\u00e9dition\u00a0:  1909 \nhttp://catalogue.bnf.fr/ark:/12148/cb30913860x \n\nou https://gallica.bnf.fr/ark:/12148/bpt6k62593672/f232.planchecontact#",
+  "date": "1909",
+  "description": "Nacelle du dirigeable Patrie",
+  "era": "historical",
+  "license": "Public domain",
+  "orig_height": 2006,
+  "orig_width": 1897,
+  "page": "texas-stand-up",
+  "path": "images/texas-stand-up/97a9f3bfa603.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Nacelle_du_dirigeable_Patrie.jpg",
+  "title": "File:Nacelle du dirigeable Patrie.jpg",
+  "video_ready": false,
+  "year": 1909
+ },
  "97aa5ff5f0b6": {
   "category": "Overseas Railroad",
   "credit": "https://www.flickr.com/photos/keyslibraries/4690899717/",
@@ -191813,6 +191925,22 @@
   "title": "File:Coffin Point Praise House.jpg",
   "video_ready": true,
   "year": 2019
+ },
+ "ac3b7e0084e1": {
+  "category": "Ellis Island",
+  "credit": "https://www.loc.gov/pictures/item/ny1356.photos.118037p",
+  "date": "",
+  "description": "",
+  "era": "historical",
+  "license": "Public domain",
+  "orig_height": 4992,
+  "orig_width": 4029,
+  "page": "growing-up-italian",
+  "path": "images/growing-up-italian/ac3b7e0084e1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:INTERIOR_LOOKING_NORTHEAST._-_Ellis_Island,_Incinerator,_New_York_Harbor,_New_York,_New_York_County,_NY_HABS_NY,31-ELLIS,1B-6.tif",
+  "title": "File:INTERIOR LOOKING NORTHEAST. - Ellis Island, Incinerator, New York Harbor, New York, New York County, NY HABS NY,31-ELLIS,1B-6.tif",
+  "video_ready": true,
+  "year": null
  },
  "ac3c9998f064": {
   "category": "Green Bank Observatory",
@@ -268938,6 +269066,22 @@
   "video_ready": true,
   "year": 1935
  },
+ "f290f44e169c": {
+  "category": "Ellis Island",
+  "credit": "Inviting Immigrants to Cleveland Poster",
+  "date": "Taken on\u00a02 August 2011, 13:29",
+  "description": "Multilingual Cleveland Board of Education poster from 1917 in English, Italian, Hungarian, Slovene, Polish, and Yiddish, advertising English classes for new immigrants in Cleveland, Ohio, USA.",
+  "era": "historical",
+  "license": "CC BY 2.0",
+  "orig_height": 2562,
+  "orig_width": 1672,
+  "page": "growing-up-italian",
+  "path": "images/growing-up-italian/f290f44e169c.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Inviting_Immigrants_to_Cleveland_Poster_(6279784636).jpg",
+  "title": "File:Inviting Immigrants to Cleveland Poster (6279784636).jpg",
+  "video_ready": false,
+  "year": 1917
+ },
  "f2988a948c4b": {
   "category": "Florida East Coast Railway",
   "credit": "Own work",
@@ -283142,6 +283286,22 @@
   "title": "File:Sloss Furnaces from Vulcan Park.jpg",
   "video_ready": false,
   "year": 2011
+ },
+ "ff64e8d07025": {
+  "category": "Airships",
+  "credit": "Own work",
+  "date": "1903-10-13",
+  "description": "A timepiece of Victoria Hong Kong",
+  "era": "historical",
+  "license": "Public domain",
+  "orig_height": 4692,
+  "orig_width": 3551,
+  "page": "texas-stand-up",
+  "path": "images/texas-stand-up/ff64e8d07025.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:19031013_HK_Timepiece_A.jpg",
+  "title": "File:19031013 HK Timepiece A.jpg",
+  "video_ready": true,
+  "year": 1903
  },
  "ff66fd8c8bf3": {
   "category": "L'Anse aux Meadows",
