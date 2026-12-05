@@ -44,13 +44,13 @@
   "wrong_license": 0
  },
  "Abandoned buildings in Texas": {
-  "already_had": 68,
+  "already_had": 69,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "lonestar-legacy",
-  "too_small": 12,
+  "too_small": 11,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -220,14 +220,14 @@
   "wrong_license": 0
  },
  "Airships": {
-  "already_had": 45,
+  "already_had": 47,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 2,
+  "kept": 0,
   "page": "texas-stand-up",
   "too_small": 33,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Airships of the United States Navy": {
@@ -957,14 +957,14 @@
   "wrong_license": 0
  },
  "Cemeteries in Texas": {
-  "already_had": 63,
+  "already_had": 65,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 2,
+  "kept": 0,
   "page": "lonestar-legacy",
   "too_small": 13,
-  "video_ready": 2,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Cemeteries in West Virginia": {
@@ -1001,14 +1001,14 @@
   "wrong_license": 0
  },
  "Child labor in the United States": {
-  "already_had": 75,
+  "already_had": 54,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 19,
   "page": "growing-up-italian",
-  "too_small": 5,
-  "video_ready": 0,
+  "too_small": 7,
+  "video_ready": 19,
   "wrong_license": 0
  },
  "Children of Italy": {
@@ -1419,14 +1419,14 @@
   "wrong_license": 0
  },
  "Ellis Island": {
-  "already_had": 59,
+  "already_had": 58,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 2,
+  "kept": 3,
   "page": "growing-up-italian",
   "too_small": 18,
-  "video_ready": 1,
+  "video_ready": 3,
   "wrong_license": 0
  },
  "Emancipation Proclamation": {
@@ -1573,14 +1573,14 @@
   "wrong_license": 3
  },
  "Fog": {
-  "already_had": 72,
+  "already_had": 69,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 3,
   "page": "appalachia-unexplained",
   "too_small": 8,
-  "video_ready": 0,
+  "video_ready": 2,
   "wrong_license": 0
  },
  "Folklore of the United States": {
@@ -1762,12 +1762,12 @@
  "Georgia (U.S. state)": {
   "already_had": 30,
   "book_scan": 0,
-  "candidates": 36,
+  "candidates": 37,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "georgia",
   "too_small": 6,
-  "video_ready": 0,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "Ghost towns in Texas": {
@@ -3192,12 +3192,12 @@
  "Photographs of W.E.B. Du Bois": {
   "already_had": 25,
   "book_scan": 0,
-  "candidates": 50,
+  "candidates": 51,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "black-unearthed",
   "too_small": 19,
-  "video_ready": 0,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "Plantations in Louisiana": {
@@ -3300,14 +3300,14 @@
   "wrong_license": 0
  },
  "Red River War": {
-  "already_had": 51,
+  "already_had": 52,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "texas-frontier-files",
   "too_small": 28,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Redstone Arsenal": {
@@ -3344,11 +3344,11 @@
   "wrong_license": 0
  },
  "Roadside attractions in the United States": {
-  "already_had": 58,
+  "already_had": 59,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "lonestar-legacy",
   "too_small": 17,
   "video_ready": 0,
@@ -3597,13 +3597,13 @@
   "wrong_license": 0
  },
  "Sicily": {
-  "already_had": 65,
+  "already_had": 61,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "growing-up-italian",
-  "too_small": 12,
+  "too_small": 18,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -3755,9 +3755,9 @@
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "florida",
-  "too_small": 50,
+  "too_small": 51,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -4048,11 +4048,11 @@
   "wrong_license": 0
  },
  "Vikings": {
-  "already_had": 41,
+  "already_had": 42,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "anglo-saxon",
   "too_small": 36,
   "video_ready": 0,
@@ -4158,8 +4158,8 @@
   "wrong_license": 0
  },
  "_era_video_ready": {
-  "historical": 4433,
-  "modern_event": 4779,
+  "historical": 4456,
+  "modern_event": 4783,
   "site_today": 2678
  }
 }
