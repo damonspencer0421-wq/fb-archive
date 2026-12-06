@@ -1001,14 +1001,14 @@
   "wrong_license": 0
  },
  "Child labor in the United States": {
-  "already_had": 54,
+  "already_had": 73,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 19,
+  "kept": 0,
   "page": "growing-up-italian",
   "too_small": 7,
-  "video_ready": 19,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Children of Italy": {
@@ -1419,14 +1419,14 @@
   "wrong_license": 0
  },
  "Ellis Island": {
-  "already_had": 58,
+  "already_had": 61,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 3,
+  "kept": 0,
   "page": "growing-up-italian",
   "too_small": 18,
-  "video_ready": 3,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Emancipation Proclamation": {
@@ -1573,14 +1573,14 @@
   "wrong_license": 3
  },
  "Fog": {
-  "already_had": 69,
+  "already_had": 72,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 3,
+  "kept": 0,
   "page": "appalachia-unexplained",
   "too_small": 8,
-  "video_ready": 2,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Folklore of the United States": {
@@ -1727,13 +1727,13 @@
   "wrong_license": 0
  },
  "Galveston, Texas": {
-  "already_had": 53,
+  "already_had": 50,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "lonestar-legacy",
-  "too_small": 27,
+  "too_small": 30,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -1749,25 +1749,25 @@
   "wrong_license": 0
  },
  "George Washington Carver": {
-  "already_had": 58,
+  "already_had": 52,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 6,
   "page": "black-unearthed",
   "too_small": 20,
-  "video_ready": 0,
+  "video_ready": 6,
   "wrong_license": 0
  },
  "Georgia (U.S. state)": {
   "already_had": 30,
   "book_scan": 0,
-  "candidates": 37,
+  "candidates": 36,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "georgia",
   "too_small": 6,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Ghost towns in Texas": {
@@ -2750,14 +2750,14 @@
   "wrong_license": 0
  },
  "Muscle Shoals, Alabama": {
-  "already_had": 71,
+  "already_had": 70,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "alabama",
   "too_small": 9,
-  "video_ready": 0,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "NARA images of African American history": {
@@ -3190,14 +3190,14 @@
   "wrong_license": 0
  },
  "Photographs of W.E.B. Du Bois": {
-  "already_had": 25,
+  "already_had": 26,
   "book_scan": 0,
   "candidates": 51,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "black-unearthed",
   "too_small": 19,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Plantations in Louisiana": {
@@ -3751,13 +3751,13 @@
   "wrong_license": 0
  },
  "Tampa, Florida": {
-  "already_had": 29,
+  "already_had": 28,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "florida",
-  "too_small": 51,
+  "too_small": 52,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -4158,7 +4158,7 @@
   "wrong_license": 0
  },
  "_era_video_ready": {
-  "historical": 4456,
+  "historical": 4463,
   "modern_event": 4783,
   "site_today": 2678
  }
