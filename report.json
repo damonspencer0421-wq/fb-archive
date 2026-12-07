@@ -429,14 +429,14 @@
   "wrong_license": 0
  },
  "Arthur Ashe": {
-  "already_had": 65,
+  "already_had": 62,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 3,
   "page": "black-unearthed",
   "too_small": 15,
-  "video_ready": 0,
+  "video_ready": 3,
   "wrong_license": 0
  },
  "Athens, Georgia": {
@@ -451,14 +451,14 @@
   "wrong_license": 0
  },
  "Atlanta": {
-  "already_had": 60,
+  "already_had": 51,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 11,
   "page": "georgia",
-  "too_small": 20,
-  "video_ready": 0,
+  "too_small": 18,
+  "video_ready": 10,
   "wrong_license": 0
  },
  "Augusta, Georgia": {
@@ -957,14 +957,14 @@
   "wrong_license": 0
  },
  "Cemeteries in Texas": {
-  "already_had": 65,
+  "already_had": 62,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 3,
   "page": "lonestar-legacy",
   "too_small": 13,
-  "video_ready": 0,
+  "video_ready": 3,
   "wrong_license": 0
  },
  "Cemeteries in West Virginia": {
@@ -1342,11 +1342,11 @@
   "wrong_license": 0
  },
  "Dance halls": {
-  "already_had": 48,
+  "already_had": 47,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "lonestar-legacy",
   "too_small": 30,
   "video_ready": 0,
@@ -1573,15 +1573,15 @@
   "wrong_license": 3
  },
  "Fog": {
-  "already_had": 72,
+  "already_had": 61,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 9,
   "page": "appalachia-unexplained",
-  "too_small": 8,
-  "video_ready": 0,
-  "wrong_license": 0
+  "too_small": 9,
+  "video_ready": 9,
+  "wrong_license": 1
  },
  "Folklore of the United States": {
   "already_had": 28,
@@ -1683,11 +1683,11 @@
   "wrong_license": 0
  },
  "Frederick Douglass": {
-  "already_had": 34,
+  "already_had": 33,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "black-unearthed",
   "too_small": 44,
   "video_ready": 0,
@@ -1742,21 +1742,21 @@
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "lonestar-legacy",
-  "too_small": 40,
+  "too_small": 39,
   "video_ready": 0,
   "wrong_license": 0
  },
  "George Washington Carver": {
-  "already_had": 52,
+  "already_had": 58,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 6,
+  "kept": 0,
   "page": "black-unearthed",
   "too_small": 20,
-  "video_ready": 6,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Georgia (U.S. state)": {
@@ -2675,12 +2675,12 @@
  "Mining disasters in the United States": {
   "already_had": 38,
   "book_scan": 0,
-  "candidates": 75,
+  "candidates": 76,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "appalachia",
   "too_small": 37,
-  "video_ready": 0,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "Minuteman Missile National Historic Site": {
@@ -2750,14 +2750,14 @@
   "wrong_license": 0
  },
  "Muscle Shoals, Alabama": {
-  "already_had": 70,
+  "already_had": 71,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "alabama",
   "too_small": 9,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "NARA images of African American history": {
@@ -2961,11 +2961,11 @@
  "One-room schoolhouses": {
   "already_had": 58,
   "book_scan": 0,
-  "candidates": 75,
+  "candidates": 74,
   "exists": true,
   "kept": 0,
   "page": "appalachia",
-  "too_small": 17,
+  "too_small": 16,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -3487,14 +3487,14 @@
   "wrong_license": 0
  },
  "Segregation": {
-  "already_had": 60,
+  "already_had": 54,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "alabama",
-  "too_small": 19,
-  "video_ready": 0,
+  "too_small": 24,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "Segregation in the United States": {
@@ -3597,13 +3597,13 @@
   "wrong_license": 0
  },
  "Sicily": {
-  "already_had": 61,
+  "already_had": 57,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "growing-up-italian",
-  "too_small": 18,
+  "too_small": 23,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -4026,13 +4026,13 @@
   "wrong_license": 0
  },
  "Viking art": {
-  "already_had": 62,
+  "already_had": 64,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "anglo-saxon",
-  "too_small": 18,
+  "too_small": 16,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -4048,13 +4048,13 @@
   "wrong_license": 0
  },
  "Vikings": {
-  "already_had": 42,
+  "already_had": 41,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "anglo-saxon",
-  "too_small": 36,
+  "too_small": 37,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -4158,8 +4158,8 @@
   "wrong_license": 0
  },
  "_era_video_ready": {
-  "historical": 4463,
-  "modern_event": 4783,
-  "site_today": 2678
+  "historical": 4468,
+  "modern_event": 4804,
+  "site_today": 2685
  }
 }
