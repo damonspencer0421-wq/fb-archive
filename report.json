@@ -429,14 +429,14 @@
   "wrong_license": 0
  },
  "Arthur Ashe": {
-  "already_had": 62,
+  "already_had": 65,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 3,
+  "kept": 0,
   "page": "black-unearthed",
   "too_small": 15,
-  "video_ready": 3,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Athens, Georgia": {
@@ -451,14 +451,14 @@
   "wrong_license": 0
  },
  "Atlanta": {
-  "already_had": 51,
+  "already_had": 57,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 11,
+  "kept": 8,
   "page": "georgia",
-  "too_small": 18,
-  "video_ready": 10,
+  "too_small": 15,
+  "video_ready": 6,
   "wrong_license": 0
  },
  "Augusta, Georgia": {
@@ -957,14 +957,14 @@
   "wrong_license": 0
  },
  "Cemeteries in Texas": {
-  "already_had": 62,
+  "already_had": 65,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 3,
+  "kept": 0,
   "page": "lonestar-legacy",
   "too_small": 13,
-  "video_ready": 3,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Cemeteries in West Virginia": {
@@ -1342,11 +1342,11 @@
   "wrong_license": 0
  },
  "Dance halls": {
-  "already_had": 47,
+  "already_had": 48,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "lonestar-legacy",
   "too_small": 30,
   "video_ready": 0,
@@ -1573,14 +1573,14 @@
   "wrong_license": 3
  },
  "Fog": {
-  "already_had": 61,
+  "already_had": 70,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 9,
+  "kept": 0,
   "page": "appalachia-unexplained",
   "too_small": 9,
-  "video_ready": 9,
+  "video_ready": 0,
   "wrong_license": 1
  },
  "Folklore of the United States": {
@@ -1683,11 +1683,11 @@
   "wrong_license": 0
  },
  "Frederick Douglass": {
-  "already_had": 33,
+  "already_had": 34,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "black-unearthed",
   "too_small": 44,
   "video_ready": 0,
@@ -1738,11 +1738,11 @@
   "wrong_license": 0
  },
  "General stores": {
-  "already_had": 40,
+  "already_had": 41,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "lonestar-legacy",
   "too_small": 39,
   "video_ready": 0,
@@ -2662,25 +2662,25 @@
   "wrong_license": 0
  },
  "Military bases in Texas": {
-  "already_had": 66,
+  "already_had": 65,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "texas-stand-up",
-  "too_small": 14,
+  "too_small": 15,
   "video_ready": 0,
   "wrong_license": 0
  },
  "Mining disasters in the United States": {
-  "already_had": 38,
+  "already_had": 39,
   "book_scan": 0,
   "candidates": 76,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "appalachia",
   "too_small": 37,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Minuteman Missile National Historic Site": {
@@ -2783,13 +2783,13 @@
   "wrong_license": 1
  },
  "Naval Air Station Corpus Christi": {
-  "already_had": 76,
+  "already_had": 75,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "texas-stand-up",
-  "too_small": 4,
+  "too_small": 5,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -3487,14 +3487,14 @@
   "wrong_license": 0
  },
  "Segregation": {
-  "already_had": 54,
+  "already_had": 55,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "alabama",
   "too_small": 24,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Segregation in the United States": {
@@ -4159,7 +4159,7 @@
  },
  "_era_video_ready": {
   "historical": 4468,
-  "modern_event": 4804,
-  "site_today": 2685
+  "modern_event": 4808,
+  "site_today": 2687
  }
 }
