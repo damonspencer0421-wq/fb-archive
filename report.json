@@ -220,13 +220,13 @@
   "wrong_license": 0
  },
  "Airships": {
-  "already_had": 47,
+  "already_had": 46,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "texas-stand-up",
-  "too_small": 33,
+  "too_small": 34,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -451,14 +451,14 @@
   "wrong_license": 0
  },
  "Atlanta": {
-  "already_had": 57,
+  "already_had": 65,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 8,
+  "kept": 0,
   "page": "georgia",
   "too_small": 15,
-  "video_ready": 6,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Augusta, Georgia": {
@@ -473,13 +473,13 @@
   "wrong_license": 1
  },
  "Austin, Texas": {
-  "already_had": 58,
+  "already_had": 56,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "lonestar-legacy",
-  "too_small": 13,
+  "too_small": 15,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -957,14 +957,14 @@
   "wrong_license": 0
  },
  "Cemeteries in Texas": {
-  "already_had": 65,
+  "already_had": 60,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 5,
   "page": "lonestar-legacy",
   "too_small": 13,
-  "video_ready": 0,
+  "video_ready": 5,
   "wrong_license": 0
  },
  "Cemeteries in West Virginia": {
@@ -3597,13 +3597,13 @@
   "wrong_license": 0
  },
  "Sicily": {
-  "already_had": 57,
+  "already_had": 58,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "growing-up-italian",
-  "too_small": 23,
+  "too_small": 21,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -4158,8 +4158,8 @@
   "wrong_license": 0
  },
  "_era_video_ready": {
-  "historical": 4468,
+  "historical": 4470,
   "modern_event": 4808,
-  "site_today": 2687
+  "site_today": 2690
  }
 }
