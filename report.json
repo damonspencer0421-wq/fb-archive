@@ -451,14 +451,14 @@
   "wrong_license": 0
  },
  "Atlanta": {
-  "already_had": 65,
+  "already_had": 63,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 3,
   "page": "georgia",
-  "too_small": 15,
-  "video_ready": 0,
+  "too_small": 14,
+  "video_ready": 3,
   "wrong_license": 0
  },
  "Augusta, Georgia": {
@@ -957,14 +957,14 @@
   "wrong_license": 0
  },
  "Cemeteries in Texas": {
-  "already_had": 60,
+  "already_had": 64,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 5,
+  "kept": 1,
   "page": "lonestar-legacy",
   "too_small": 13,
-  "video_ready": 5,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "Cemeteries in West Virginia": {
@@ -1408,11 +1408,11 @@
   "wrong_license": 0
  },
  "El Paso, Texas": {
-  "already_had": 68,
+  "already_had": 67,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "lonestar-legacy",
   "too_small": 12,
   "video_ready": 0,
@@ -1907,10 +1907,10 @@
   "book_scan": 2,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "black-unearthed",
-  "too_small": 64,
-  "video_ready": 0,
+  "too_small": 63,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "Harriet Tubman": {
@@ -1995,9 +1995,9 @@
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "texas-stand-up",
-  "too_small": 11,
+  "too_small": 10,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -2730,12 +2730,12 @@
  "Montgomery Bus Boycott": {
   "already_had": 26,
   "book_scan": 0,
-  "candidates": 63,
+  "candidates": 64,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "black-unearthed",
   "too_small": 36,
-  "video_ready": 0,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "Montgomery, Alabama": {
@@ -2816,13 +2816,13 @@
   "wrong_license": 0
  },
  "New Orleans": {
-  "already_had": 34,
+  "already_had": 31,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 2,
   "page": "louisiana",
-  "too_small": 46,
+  "too_small": 47,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -3443,13 +3443,13 @@
   "wrong_license": 0
  },
  "San Antonio, Texas": {
-  "already_had": 69,
+  "already_had": 66,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 2,
   "page": "lonestar-legacy",
-  "too_small": 11,
+  "too_small": 12,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -3553,14 +3553,14 @@
   "wrong_license": 0
  },
  "Sherman's March to the Sea": {
-  "already_had": 65,
+  "already_had": 64,
   "book_scan": 3,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "georgia",
   "too_small": 12,
-  "video_ready": 0,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "Shipwrecks in Florida": {
@@ -4158,8 +4158,8 @@
   "wrong_license": 0
  },
  "_era_video_ready": {
-  "historical": 4470,
+  "historical": 4473,
   "modern_event": 4808,
-  "site_today": 2690
+  "site_today": 2694
  }
 }
