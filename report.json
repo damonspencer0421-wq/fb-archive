@@ -583,14 +583,14 @@
   "wrong_license": 0
  },
  "Bayous": {
-  "already_had": 17,
+  "already_had": 18,
   "book_scan": 0,
   "candidates": 24,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "louisiana",
   "too_small": 6,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Beaumont, Texas": {
@@ -928,9 +928,9 @@
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "anglo-saxon",
-  "too_small": 33,
+  "too_small": 32,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -1397,11 +1397,11 @@
   "wrong_license": 0
  },
  "Eglin Air Force Base": {
-  "already_had": 76,
+  "already_had": 77,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "florida",
   "too_small": 2,
   "video_ready": 0,
@@ -1716,13 +1716,13 @@
   "wrong_license": 0
  },
  "Freedmen's Bureau": {
-  "already_had": 52,
+  "already_had": 51,
   "book_scan": 2,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "black-unearthed",
-  "too_small": 26,
+  "too_small": 27,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -1870,13 +1870,13 @@
   "wrong_license": 0
  },
  "Grocery stores": {
-  "already_had": 41,
+  "already_had": 40,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "growing-up-italian",
-  "too_small": 39,
+  "too_small": 40,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -2244,13 +2244,13 @@
   "wrong_license": 0
  },
  "James Baldwin": {
-  "already_had": 51,
+  "already_had": 50,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "black-unearthed",
-  "too_small": 28,
+  "too_small": 29,
   "video_ready": 0,
   "wrong_license": 1
  },
@@ -3469,10 +3469,10 @@
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "lonestar-legacy",
-  "too_small": 22,
-  "video_ready": 0,
+  "too_small": 21,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "Scottsboro Boys": {
@@ -3597,13 +3597,13 @@
   "wrong_license": 0
  },
  "Sicily": {
-  "already_had": 59,
+  "already_had": 61,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "growing-up-italian",
-  "too_small": 20,
+  "too_small": 18,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -3674,14 +3674,14 @@
   "wrong_license": 0
  },
  "St. Augustine, Florida": {
-  "already_had": 57,
+  "already_had": 48,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 10,
   "page": "florida",
-  "too_small": 23,
-  "video_ready": 0,
+  "too_small": 22,
+  "video_ready": 10,
   "wrong_license": 0
  },
  "Staffordshire Hoard": {
@@ -4158,8 +4158,8 @@
   "wrong_license": 0
  },
  "_era_video_ready": {
-  "historical": 4477,
-  "modern_event": 4808,
-  "site_today": 2694
+  "historical": 4478,
+  "modern_event": 4812,
+  "site_today": 2700
  }
 }
