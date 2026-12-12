@@ -451,14 +451,14 @@
   "wrong_license": 0
  },
  "Atlanta": {
-  "already_had": 63,
+  "already_had": 66,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 3,
+  "kept": 0,
   "page": "georgia",
   "too_small": 14,
-  "video_ready": 3,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Augusta, Georgia": {
@@ -585,12 +585,12 @@
  "Bayous": {
   "already_had": 17,
   "book_scan": 0,
-  "candidates": 23,
+  "candidates": 24,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "louisiana",
   "too_small": 6,
-  "video_ready": 0,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "Beaumont, Texas": {
@@ -957,14 +957,14 @@
   "wrong_license": 0
  },
  "Cemeteries in Texas": {
-  "already_had": 64,
+  "already_had": 65,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "lonestar-legacy",
   "too_small": 13,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Cemeteries in West Virginia": {
@@ -1397,22 +1397,22 @@
   "wrong_license": 0
  },
  "Eglin Air Force Base": {
-  "already_had": 77,
+  "already_had": 76,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "florida",
   "too_small": 2,
   "video_ready": 0,
   "wrong_license": 0
  },
  "El Paso, Texas": {
-  "already_had": 67,
+  "already_had": 68,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "lonestar-legacy",
   "too_small": 12,
   "video_ready": 0,
@@ -1903,14 +1903,14 @@
   "wrong_license": 0
  },
  "Harlem Renaissance": {
-  "already_had": 14,
+  "already_had": 15,
   "book_scan": 2,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "black-unearthed",
   "too_small": 63,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Harriet Tubman": {
@@ -1991,11 +1991,11 @@
   "wrong_license": 1
  },
  "History of Galveston, Texas": {
-  "already_had": 69,
+  "already_had": 70,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "texas-stand-up",
   "too_small": 10,
   "video_ready": 0,
@@ -2728,14 +2728,14 @@
   "wrong_license": 0
  },
  "Montgomery Bus Boycott": {
-  "already_had": 26,
+  "already_had": 27,
   "book_scan": 0,
   "candidates": 64,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "black-unearthed",
   "too_small": 36,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Montgomery, Alabama": {
@@ -2816,11 +2816,11 @@
   "wrong_license": 0
  },
  "New Orleans": {
-  "already_had": 31,
+  "already_had": 33,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 2,
+  "kept": 0,
   "page": "louisiana",
   "too_small": 47,
   "video_ready": 0,
@@ -3443,11 +3443,11 @@
   "wrong_license": 0
  },
  "San Antonio, Texas": {
-  "already_had": 66,
+  "already_had": 68,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 2,
+  "kept": 0,
   "page": "lonestar-legacy",
   "too_small": 12,
   "video_ready": 0,
@@ -3553,14 +3553,14 @@
   "wrong_license": 0
  },
  "Sherman's March to the Sea": {
-  "already_had": 64,
+  "already_had": 65,
   "book_scan": 3,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "georgia",
   "too_small": 12,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Shipwrecks in Florida": {
@@ -3597,13 +3597,13 @@
   "wrong_license": 0
  },
  "Sicily": {
-  "already_had": 58,
+  "already_had": 59,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "growing-up-italian",
-  "too_small": 21,
+  "too_small": 20,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -4158,7 +4158,7 @@
   "wrong_license": 0
  },
  "_era_video_ready": {
-  "historical": 4473,
+  "historical": 4477,
   "modern_event": 4808,
   "site_today": 2694
  }
