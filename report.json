@@ -224,10 +224,10 @@
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "texas-stand-up",
-  "too_small": 34,
-  "video_ready": 0,
+  "too_small": 33,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "Airships of the United States Navy": {
@@ -726,13 +726,13 @@
   "wrong_license": 0
  },
  "Book of Kells": {
-  "already_had": 23,
+  "already_had": 27,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 2,
   "page": "anglo-saxon",
-  "too_small": 57,
+  "too_small": 51,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -924,11 +924,11 @@
   "wrong_license": 0
  },
  "Celtic crosses": {
-  "already_had": 47,
+  "already_had": 48,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "anglo-saxon",
   "too_small": 32,
   "video_ready": 0,
@@ -1762,12 +1762,12 @@
  "Georgia (U.S. state)": {
   "already_had": 30,
   "book_scan": 0,
-  "candidates": 36,
+  "candidates": 77,
   "exists": true,
-  "kept": 0,
+  "kept": 37,
   "page": "georgia",
-  "too_small": 6,
-  "video_ready": 0,
+  "too_small": 10,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "Ghost towns in Texas": {
@@ -2017,10 +2017,10 @@
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "growing-up-italian",
-  "too_small": 48,
-  "video_ready": 0,
+  "too_small": 47,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "History of Key West, Florida": {
@@ -2310,14 +2310,14 @@
   "wrong_license": 0
  },
  "Katherine Johnson": {
-  "already_had": 62,
+  "already_had": 61,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "black-unearthed",
   "too_small": 17,
-  "video_ready": 0,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "Killeen, Texas": {
@@ -2849,14 +2849,14 @@
   "wrong_license": 0
  },
  "Nike missile sites": {
-  "already_had": 56,
+  "already_had": 55,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "texas-stand-up",
   "too_small": 23,
-  "video_ready": 0,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "Nina Simone": {
@@ -3465,14 +3465,14 @@
   "wrong_license": 0
  },
  "Schools in Texas": {
-  "already_had": 58,
+  "already_had": 59,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "lonestar-legacy",
   "too_small": 21,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Scottsboro Boys": {
@@ -3674,14 +3674,14 @@
   "wrong_license": 0
  },
  "St. Augustine, Florida": {
-  "already_had": 48,
+  "already_had": 58,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 10,
+  "kept": 0,
   "page": "florida",
   "too_small": 22,
-  "video_ready": 10,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Staffordshire Hoard": {
@@ -4103,13 +4103,13 @@
   "wrong_license": 0
  },
  "Wild West shows": {
-  "already_had": 49,
+  "already_had": 48,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "texas-frontier-files",
-  "too_small": 30,
+  "too_small": 31,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -4159,7 +4159,7 @@
  },
  "_era_video_ready": {
   "historical": 4478,
-  "modern_event": 4812,
-  "site_today": 2700
+  "modern_event": 4815,
+  "site_today": 2702
  }
 }
