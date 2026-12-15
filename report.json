@@ -165,25 +165,25 @@
   "wrong_license": 0
  },
  "African Americans in World War I": {
-  "already_had": 60,
+  "already_had": 57,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 3,
   "page": "black-unearthed",
   "too_small": 20,
-  "video_ready": 0,
+  "video_ready": 3,
   "wrong_license": 0
  },
  "African Americans in World War II": {
-  "already_had": 62,
+  "already_had": 17,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 24,
   "page": "black-unearthed",
-  "too_small": 18,
-  "video_ready": 0,
+  "too_small": 26,
+  "video_ready": 17,
   "wrong_license": 0
  },
  "African Americans in the American Civil War": {
@@ -220,14 +220,14 @@
   "wrong_license": 0
  },
  "Airships": {
-  "already_had": 46,
+  "already_had": 47,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "texas-stand-up",
   "too_small": 33,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Airships of the United States Navy": {
@@ -484,13 +484,13 @@
   "wrong_license": 0
  },
  "Bakeries": {
-  "already_had": 51,
+  "already_had": 52,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "growing-up-italian",
-  "too_small": 28,
+  "too_small": 27,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -726,11 +726,11 @@
   "wrong_license": 0
  },
  "Book of Kells": {
-  "already_had": 27,
+  "already_had": 29,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 2,
+  "kept": 0,
   "page": "anglo-saxon",
   "too_small": 51,
   "video_ready": 0,
@@ -1060,10 +1060,10 @@
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "black-unearthed",
-  "too_small": 32,
-  "video_ready": 0,
+  "too_small": 31,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "Civilian Conservation Corps": {
@@ -1408,14 +1408,14 @@
   "wrong_license": 0
  },
  "El Paso, Texas": {
-  "already_had": 68,
+  "already_had": 67,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "lonestar-legacy",
   "too_small": 12,
-  "video_ready": 0,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "Ellis Island": {
@@ -1760,14 +1760,14 @@
   "wrong_license": 0
  },
  "Georgia (U.S. state)": {
-  "already_had": 30,
+  "already_had": 67,
   "book_scan": 0,
   "candidates": 77,
   "exists": true,
-  "kept": 37,
+  "kept": 0,
   "page": "georgia",
   "too_small": 10,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Ghost towns in Texas": {
@@ -1947,14 +1947,14 @@
   "wrong_license": 0
  },
  "Historically black colleges and universities": {
-  "already_had": 68,
+  "already_had": 67,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "black-unearthed",
   "too_small": 12,
-  "video_ready": 0,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "History of Atlanta": {
@@ -2013,14 +2013,14 @@
   "wrong_license": 0
  },
  "History of Italy": {
-  "already_had": 30,
+  "already_had": 31,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "growing-up-italian",
   "too_small": 47,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "History of Key West, Florida": {
@@ -2310,14 +2310,14 @@
   "wrong_license": 0
  },
  "Katherine Johnson": {
-  "already_had": 61,
+  "already_had": 62,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "black-unearthed",
   "too_small": 17,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Killeen, Texas": {
@@ -2376,14 +2376,14 @@
   "wrong_license": 0
  },
  "Laughlin Air Force Base": {
-  "already_had": 69,
+  "already_had": 67,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "texas-stand-up",
-  "too_small": 11,
-  "video_ready": 0,
+  "too_small": 12,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "Lindisfarne": {
@@ -2849,14 +2849,14 @@
   "wrong_license": 0
  },
  "Nike missile sites": {
-  "already_had": 55,
+  "already_had": 56,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "texas-stand-up",
   "too_small": 23,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Nina Simone": {
@@ -4158,8 +4158,8 @@
   "wrong_license": 0
  },
  "_era_video_ready": {
-  "historical": 4478,
-  "modern_event": 4815,
+  "historical": 4497,
+  "modern_event": 4820,
   "site_today": 2702
  }
 }
