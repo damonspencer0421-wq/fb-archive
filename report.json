@@ -176,14 +176,14 @@
   "wrong_license": 0
  },
  "African Americans in World War II": {
-  "already_had": 41,
+  "already_had": 52,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 11,
+  "kept": 2,
   "page": "black-unearthed",
   "too_small": 26,
-  "video_ready": 8,
+  "video_ready": 2,
   "wrong_license": 0
  },
  "African Americans in the American Civil War": {
@@ -3839,14 +3839,14 @@
   "wrong_license": 0
  },
  "Texas State Capitol": {
-  "already_had": 69,
+  "already_had": 31,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 28,
   "page": "lonestar-legacy",
-  "too_small": 5,
-  "video_ready": 0,
+  "too_small": 20,
+  "video_ready": 20,
   "wrong_license": 0
  },
  "Texas in the 20th century": {
@@ -4158,8 +4158,8 @@
   "wrong_license": 0
  },
  "_era_video_ready": {
-  "historical": 4505,
-  "modern_event": 4820,
-  "site_today": 2702
+  "historical": 4510,
+  "modern_event": 4832,
+  "site_today": 2707
  }
 }
