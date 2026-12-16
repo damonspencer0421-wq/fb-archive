@@ -165,25 +165,25 @@
   "wrong_license": 0
  },
  "African Americans in World War I": {
-  "already_had": 57,
+  "already_had": 60,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 3,
+  "kept": 0,
   "page": "black-unearthed",
   "too_small": 20,
-  "video_ready": 3,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "African Americans in World War II": {
-  "already_had": 17,
+  "already_had": 41,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 24,
+  "kept": 11,
   "page": "black-unearthed",
   "too_small": 26,
-  "video_ready": 17,
+  "video_ready": 8,
   "wrong_license": 0
  },
  "African Americans in the American Civil War": {
@@ -244,11 +244,11 @@
  "Alabama": {
   "already_had": 12,
   "book_scan": 0,
-  "candidates": 27,
+  "candidates": 29,
   "exists": true,
   "kept": 0,
   "page": "alabama",
-  "too_small": 15,
+  "too_small": 17,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -1056,14 +1056,14 @@
   "wrong_license": 1
  },
  "Civil Rights Movement": {
-  "already_had": 47,
+  "already_had": 48,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "black-unearthed",
   "too_small": 31,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Civilian Conservation Corps": {
@@ -1408,14 +1408,14 @@
   "wrong_license": 0
  },
  "El Paso, Texas": {
-  "already_had": 67,
+  "already_had": 68,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "lonestar-legacy",
   "too_small": 12,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Ellis Island": {
@@ -1947,14 +1947,14 @@
   "wrong_license": 0
  },
  "Historically black colleges and universities": {
-  "already_had": 67,
+  "already_had": 68,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "black-unearthed",
   "too_small": 12,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "History of Atlanta": {
@@ -1980,13 +1980,13 @@
   "wrong_license": 0
  },
  "History of Florida": {
-  "already_had": 35,
+  "already_had": 34,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "florida",
-  "too_small": 43,
+  "too_small": 44,
   "video_ready": 0,
   "wrong_license": 1
  },
@@ -2376,14 +2376,14 @@
   "wrong_license": 0
  },
  "Laughlin Air Force Base": {
-  "already_had": 67,
+  "already_had": 68,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "texas-stand-up",
   "too_small": 12,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Lindisfarne": {
@@ -3432,7 +3432,7 @@
   "wrong_license": 0
  },
  "San Antonio River": {
-  "already_had": 59,
+  "already_had": 58,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
@@ -3440,7 +3440,7 @@
   "page": "texas-stand-up",
   "too_small": 21,
   "video_ready": 0,
-  "wrong_license": 0
+  "wrong_license": 1
  },
  "San Antonio, Texas": {
   "already_had": 68,
@@ -4158,7 +4158,7 @@
   "wrong_license": 0
  },
  "_era_video_ready": {
-  "historical": 4497,
+  "historical": 4505,
   "modern_event": 4820,
   "site_today": 2702
  }
