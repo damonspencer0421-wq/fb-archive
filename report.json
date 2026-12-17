@@ -176,14 +176,14 @@
   "wrong_license": 0
  },
  "African Americans in World War II": {
-  "already_had": 52,
+  "already_had": 54,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 2,
+  "kept": 0,
   "page": "black-unearthed",
   "too_small": 26,
-  "video_ready": 2,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "African Americans in the American Civil War": {
@@ -1089,13 +1089,13 @@
   "wrong_license": 0
  },
  "Coal miners": {
-  "already_had": 40,
+  "already_had": 44,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "alabama",
-  "too_small": 36,
+  "too_small": 33,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -2772,14 +2772,14 @@
   "wrong_license": 0
  },
  "Naples": {
-  "already_had": 52,
+  "already_had": 51,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "growing-up-italian",
   "too_small": 26,
-  "video_ready": 0,
+  "video_ready": 1,
   "wrong_license": 1
  },
  "Naval Air Station Corpus Christi": {
@@ -3751,13 +3751,13 @@
   "wrong_license": 0
  },
  "Tampa, Florida": {
-  "already_had": 28,
+  "already_had": 18,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "florida",
-  "too_small": 52,
+  "too_small": 62,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -3839,14 +3839,14 @@
   "wrong_license": 0
  },
  "Texas State Capitol": {
-  "already_had": 31,
+  "already_had": 59,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 28,
+  "kept": 0,
   "page": "lonestar-legacy",
   "too_small": 20,
-  "video_ready": 20,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Texas in the 20th century": {
@@ -4158,7 +4158,7 @@
   "wrong_license": 0
  },
  "_era_video_ready": {
-  "historical": 4510,
+  "historical": 4514,
   "modern_event": 4832,
   "site_today": 2707
  }
