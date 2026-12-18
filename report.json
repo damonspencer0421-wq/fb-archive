@@ -484,14 +484,14 @@
   "wrong_license": 0
  },
  "Bakeries": {
-  "already_had": 52,
+  "already_had": 50,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "growing-up-italian",
-  "too_small": 27,
-  "video_ready": 0,
+  "too_small": 28,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "Banks in Texas": {
@@ -1342,25 +1342,25 @@
   "wrong_license": 0
  },
  "Dance halls": {
-  "already_had": 48,
+  "already_had": 44,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 2,
   "page": "lonestar-legacy",
-  "too_small": 30,
-  "video_ready": 0,
+  "too_small": 32,
+  "video_ready": 2,
   "wrong_license": 1
  },
  "Davis-Monthan Air Force Base": {
-  "already_had": 78,
+  "already_had": 76,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 2,
   "page": "texas-stand-up",
   "too_small": 2,
-  "video_ready": 0,
+  "video_ready": 2,
   "wrong_license": 0
  },
  "Domesday Book": {
@@ -2578,10 +2578,10 @@
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "louisiana",
-  "too_small": 7,
-  "video_ready": 0,
+  "too_small": 6,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "Marfa lights": {
@@ -2772,14 +2772,14 @@
   "wrong_license": 0
  },
  "Naples": {
-  "already_had": 51,
+  "already_had": 52,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "growing-up-italian",
   "too_small": 26,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 1
  },
  "Naval Air Station Corpus Christi": {
@@ -4158,8 +4158,8 @@
   "wrong_license": 0
  },
  "_era_video_ready": {
-  "historical": 4514,
-  "modern_event": 4832,
+  "historical": 4515,
+  "modern_event": 4837,
   "site_today": 2707
  }
 }
