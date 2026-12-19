@@ -484,14 +484,14 @@
   "wrong_license": 0
  },
  "Bakeries": {
-  "already_had": 50,
+  "already_had": 51,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "growing-up-italian",
   "too_small": 28,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Banks in Texas": {
@@ -957,14 +957,14 @@
   "wrong_license": 0
  },
  "Cemeteries in Texas": {
-  "already_had": 65,
+  "already_had": 64,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "lonestar-legacy",
   "too_small": 13,
-  "video_ready": 0,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "Cemeteries in West Virginia": {
@@ -1342,25 +1342,25 @@
   "wrong_license": 0
  },
  "Dance halls": {
-  "already_had": 44,
+  "already_had": 46,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 2,
+  "kept": 0,
   "page": "lonestar-legacy",
   "too_small": 32,
-  "video_ready": 2,
+  "video_ready": 0,
   "wrong_license": 1
  },
  "Davis-Monthan Air Force Base": {
-  "already_had": 76,
+  "already_had": 78,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 2,
+  "kept": 0,
   "page": "texas-stand-up",
   "too_small": 2,
-  "video_ready": 2,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Domesday Book": {
@@ -2233,14 +2233,14 @@
   "wrong_license": 0
  },
  "Jacob Riis": {
-  "already_had": 45,
+  "already_had": 43,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "growing-up-italian",
-  "too_small": 34,
-  "video_ready": 0,
+  "too_small": 35,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "James Baldwin": {
@@ -2574,14 +2574,14 @@
   "wrong_license": 0
  },
  "Mardi Gras": {
-  "already_had": 73,
+  "already_had": 74,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "louisiana",
   "too_small": 6,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Marfa lights": {
@@ -2620,12 +2620,12 @@
  "Matagorda Bay": {
   "already_had": 36,
   "book_scan": 0,
-  "candidates": 67,
+  "candidates": 68,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "texas-stand-up",
   "too_small": 30,
-  "video_ready": 0,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "Matewan, West Virginia": {
@@ -4158,8 +4158,8 @@
   "wrong_license": 0
  },
  "_era_video_ready": {
-  "historical": 4515,
-  "modern_event": 4837,
-  "site_today": 2707
+  "historical": 4516,
+  "modern_event": 4838,
+  "site_today": 2708
  }
 }
