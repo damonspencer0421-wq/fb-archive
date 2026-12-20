@@ -440,14 +440,14 @@
   "wrong_license": 0
  },
  "Athens, Georgia": {
-  "already_had": 57,
+  "already_had": 52,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 5,
   "page": "georgia",
-  "too_small": 22,
-  "video_ready": 0,
+  "too_small": 21,
+  "video_ready": 5,
   "wrong_license": 0
  },
  "Atlanta": {
@@ -517,14 +517,14 @@
   "wrong_license": 0
  },
  "Barksdale Air Force Base": {
-  "already_had": 16,
+  "already_had": 15,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "louisiana",
   "too_small": 48,
-  "video_ready": 0,
+  "video_ready": 1,
   "wrong_license": 16
  },
  "Barns in Texas": {
@@ -957,14 +957,14 @@
   "wrong_license": 0
  },
  "Cemeteries in Texas": {
-  "already_had": 64,
+  "already_had": 65,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "lonestar-legacy",
   "too_small": 13,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Cemeteries in West Virginia": {
@@ -1025,12 +1025,12 @@
  "Chisholm Trail": {
   "already_had": 24,
   "book_scan": 0,
-  "candidates": 26,
+  "candidates": 28,
   "exists": true,
-  "kept": 0,
+  "kept": 2,
   "page": "lonestar-legacy",
   "too_small": 2,
-  "video_ready": 0,
+  "video_ready": 2,
   "wrong_license": 0
  },
  "Chuckwagons": {
@@ -1980,14 +1980,14 @@
   "wrong_license": 0
  },
  "History of Florida": {
-  "already_had": 34,
+  "already_had": 33,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "florida",
   "too_small": 44,
-  "video_ready": 0,
+  "video_ready": 1,
   "wrong_license": 1
  },
  "History of Galveston, Texas": {
@@ -2233,14 +2233,14 @@
   "wrong_license": 0
  },
  "Jacob Riis": {
-  "already_had": 43,
+  "already_had": 44,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "growing-up-italian",
   "too_small": 35,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "James Baldwin": {
@@ -2618,14 +2618,14 @@
   "wrong_license": 0
  },
  "Matagorda Bay": {
-  "already_had": 36,
+  "already_had": 37,
   "book_scan": 0,
   "candidates": 68,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "texas-stand-up",
   "too_small": 30,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Matewan, West Virginia": {
@@ -2772,11 +2772,11 @@
   "wrong_license": 0
  },
  "Naples": {
-  "already_had": 52,
+  "already_had": 51,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "growing-up-italian",
   "too_small": 26,
   "video_ready": 0,
@@ -3392,9 +3392,9 @@
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "anglo-saxon",
-  "too_small": 41,
+  "too_small": 40,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -3711,10 +3711,10 @@
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "louisiana",
-  "too_small": 18,
-  "video_ready": 0,
+  "too_small": 17,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "Street vendors in New York City": {
@@ -4158,8 +4158,8 @@
   "wrong_license": 0
  },
  "_era_video_ready": {
-  "historical": 4516,
-  "modern_event": 4838,
+  "historical": 4517,
+  "modern_event": 4847,
   "site_today": 2708
  }
 }
