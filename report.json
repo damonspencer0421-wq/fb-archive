@@ -440,14 +440,14 @@
   "wrong_license": 0
  },
  "Athens, Georgia": {
-  "already_had": 52,
+  "already_had": 57,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 5,
+  "kept": 0,
   "page": "georgia",
   "too_small": 21,
-  "video_ready": 5,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Atlanta": {
@@ -517,14 +517,14 @@
   "wrong_license": 0
  },
  "Barksdale Air Force Base": {
-  "already_had": 15,
+  "already_had": 16,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "louisiana",
   "too_small": 48,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 16
  },
  "Barns in Texas": {
@@ -957,14 +957,14 @@
   "wrong_license": 0
  },
  "Cemeteries in Texas": {
-  "already_had": 65,
+  "already_had": 64,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "lonestar-legacy",
   "too_small": 13,
-  "video_ready": 0,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "Cemeteries in West Virginia": {
@@ -1023,14 +1023,14 @@
   "wrong_license": 2
  },
  "Chisholm Trail": {
-  "already_had": 24,
+  "already_had": 26,
   "book_scan": 0,
   "candidates": 28,
   "exists": true,
-  "kept": 2,
+  "kept": 0,
   "page": "lonestar-legacy",
   "too_small": 2,
-  "video_ready": 2,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Chuckwagons": {
@@ -1331,7 +1331,7 @@
   "wrong_license": 0
  },
  "Dallas, Texas": {
-  "already_had": 46,
+  "already_had": 45,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
@@ -1980,14 +1980,14 @@
   "wrong_license": 0
  },
  "History of Florida": {
-  "already_had": 33,
+  "already_had": 34,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "florida",
   "too_small": 44,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 1
  },
  "History of Galveston, Texas": {
@@ -2772,11 +2772,11 @@
   "wrong_license": 0
  },
  "Naples": {
-  "already_had": 51,
+  "already_had": 52,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "growing-up-italian",
   "too_small": 26,
   "video_ready": 0,
@@ -3388,11 +3388,11 @@
   "wrong_license": 0
  },
  "Runic inscriptions": {
-  "already_had": 38,
+  "already_had": 39,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "anglo-saxon",
   "too_small": 40,
   "video_ready": 0,
@@ -3707,14 +3707,14 @@
   "wrong_license": 0
  },
  "Steamboats": {
-  "already_had": 62,
+  "already_had": 63,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "louisiana",
   "too_small": 17,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Street vendors in New York City": {
@@ -4059,24 +4059,24 @@
   "wrong_license": 0
  },
  "Waco, Texas": {
-  "already_had": 52,
+  "already_had": 51,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "lonestar-legacy",
   "too_small": 27,
-  "video_ready": 0,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "Weeki Wachee Springs": {
   "already_had": 18,
   "book_scan": 0,
-  "candidates": 36,
+  "candidates": 38,
   "exists": true,
   "kept": 0,
   "page": "florida",
-  "too_small": 18,
+  "too_small": 20,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -4158,8 +4158,8 @@
   "wrong_license": 0
  },
  "_era_video_ready": {
-  "historical": 4517,
-  "modern_event": 4847,
+  "historical": 4518,
+  "modern_event": 4848,
   "site_today": 2708
  }
 }

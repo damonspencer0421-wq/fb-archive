@@ -119493,6 +119493,22 @@
   "video_ready": false,
   "year": 2024
  },
+ "69329ae170c9": {
+  "category": "Waco, Texas",
+  "credit": "Own work",
+  "date": "20 December 2026\u00a0(according to Exif data)",
+  "description": "A red tray with brown paper lining sitting on a cafeteria cable at Terry Black's Barbecue in Waco, Texas. The tray holds a sliced sausage link, sliced pork ribs, sliced brisket, and sliced turkey.",
+  "era": "modern_event",
+  "license": "CC BY-SA 4.0",
+  "orig_height": 3072,
+  "orig_width": 4080,
+  "page": "lonestar-legacy",
+  "path": "images/lonestar-legacy/69329ae170c9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:A_tray_of_barbecue_meats_from_Terry_Black%27s_Barbecue_in_Waco,_Texas.jpg",
+  "title": "File:A tray of barbecue meats from Terry Black's Barbecue in Waco, Texas.jpg",
+  "video_ready": true,
+  "year": 2026
+ },
  "69339ff2b45e": {
   "category": "Green Bank Observatory",
   "credit": "Own work\n\nTransferred from en.wikipedia to Commons by User:Geremia using CommonsHelper.",
@@ -165846,6 +165862,22 @@
   "title": "File:Chinati Hot Springs - panoramio.jpg",
   "video_ready": true,
   "year": 2011
+ },
+ "921f13af0be0": {
+  "category": "Cemeteries in Texas",
+  "credit": "Own work",
+  "date": "Taken on\u00a018 December 2026, 14:09:31",
+  "description": "Burditt Prairie Cemetery in Austin, Texas, United States was established in 1850.",
+  "era": "historical",
+  "license": "CC BY 4.0",
+  "orig_height": 2000,
+  "orig_width": 3556,
+  "page": "lonestar-legacy",
+  "path": "images/lonestar-legacy/921f13af0be0.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Burditt_Prairie_Cemetery_Austin_Texas_2026.jpg",
+  "title": "File:Burditt Prairie Cemetery Austin Texas 2026.jpg",
+  "video_ready": true,
+  "year": 1850
  },
  "9222d19776e9": {
   "category": "Everglades National Park",
