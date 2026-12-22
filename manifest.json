@@ -232172,6 +232172,22 @@
   "video_ready": false,
   "year": 2005
  },
+ "cd6b61992e53": {
+  "category": "Sicily",
+  "credit": "Own work",
+  "date": "2026-12-22",
+  "description": "Panoramica di alcuni monumenti di Messina",
+  "era": "site_today",
+  "license": "CC BY-SA 4.0",
+  "orig_height": 1370,
+  "orig_width": 1549,
+  "page": "growing-up-italian",
+  "path": "images/growing-up-italian/cd6b61992e53.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Panoramica_di_alcuni_monumenti_di_Messina.jpg",
+  "title": "File:Panoramica di alcuni monumenti di Messina.jpg",
+  "video_ready": false,
+  "year": 2026
+ },
  "cd70bc2a668d": {
   "category": "Augusta, Georgia",
   "credit": "https://web.archive.org/web/20161030194522/http://www.panoramio.com/photo/114014946",
@@ -256943,6 +256959,22 @@
   "title": "File:Cabin Texas hill country.jpg",
   "video_ready": false,
   "year": 2020
+ },
+ "e3c4d99348fe": {
+  "category": "Huntsville, Alabama",
+  "credit": "Own work",
+  "date": "2023-02-19 12:35:17",
+  "description": "Huntsville Museum of Art viewed from the side of a hill",
+  "era": "site_today",
+  "license": "CC BY-SA 4.0",
+  "orig_height": 1628,
+  "orig_width": 2624,
+  "page": "alabama",
+  "path": "images/alabama/e3c4d99348fe.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Huntsville_Museum_of_Art_(2023).jpg",
+  "title": "File:Huntsville Museum of Art (2023).jpg",
+  "video_ready": true,
+  "year": 2023
  },
  "e3c5ad255ea6": {
   "category": "Lower East Side",

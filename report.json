@@ -957,14 +957,14 @@
   "wrong_license": 0
  },
  "Cemeteries in Texas": {
-  "already_had": 64,
+  "already_had": 65,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "lonestar-legacy",
   "too_small": 13,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Cemeteries in West Virginia": {
@@ -2112,14 +2112,14 @@
   "wrong_license": 0
  },
  "Huntsville, Alabama": {
-  "already_had": 62,
+  "already_had": 61,
   "book_scan": 1,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "alabama",
   "too_small": 17,
-  "video_ready": 0,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "Hurricane Betsy": {
@@ -3597,11 +3597,11 @@
   "wrong_license": 0
  },
  "Sicily": {
-  "already_had": 61,
+  "already_had": 60,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "growing-up-italian",
   "too_small": 18,
   "video_ready": 0,
@@ -4059,14 +4059,14 @@
   "wrong_license": 0
  },
  "Waco, Texas": {
-  "already_had": 51,
+  "already_had": 52,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "lonestar-legacy",
   "too_small": 27,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Weeki Wachee Springs": {
@@ -4160,6 +4160,6 @@
  "_era_video_ready": {
   "historical": 4518,
   "modern_event": 4848,
-  "site_today": 2708
+  "site_today": 2709
  }
 }
