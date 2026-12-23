@@ -352,11 +352,11 @@
   "wrong_license": 0
  },
  "Anglo-Saxons": {
-  "already_had": 42,
+  "already_had": 41,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "anglo-saxon",
   "too_small": 37,
   "video_ready": 0,
@@ -1331,14 +1331,14 @@
   "wrong_license": 0
  },
  "Dallas, Texas": {
-  "already_had": 45,
+  "already_had": 44,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "texas-unearthed",
   "too_small": 32,
-  "video_ready": 0,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "Dance halls": {
@@ -2112,14 +2112,14 @@
   "wrong_license": 0
  },
  "Huntsville, Alabama": {
-  "already_had": 61,
+  "already_had": 62,
   "book_scan": 1,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "alabama",
   "too_small": 17,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Hurricane Betsy": {
@@ -3597,11 +3597,11 @@
   "wrong_license": 0
  },
  "Sicily": {
-  "already_had": 60,
+  "already_had": 61,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "growing-up-italian",
   "too_small": 18,
   "video_ready": 0,
@@ -4159,7 +4159,7 @@
  },
  "_era_video_ready": {
   "historical": 4518,
-  "modern_event": 4848,
+  "modern_event": 4849,
   "site_today": 2709
  }
 }

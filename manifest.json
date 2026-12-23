@@ -16708,6 +16708,22 @@
   "video_ready": false,
   "year": 2010
  },
+ "0e180f9cede9": {
+  "category": "Anglo-Saxons",
+  "credit": "https://finds.org.uk/database/ajax/download/id/67458Catalog: https://finds.org.uk/database/images/image/id/67458/recordtype/artefacts archive copy at the Wayback MachineArtefact: https://finds.org.uk/database/artefacts/record/id/99719",
+  "date": "between 400 and 850",
+  "description": "Three sherds of Anglo-Saxon pottery weighing 15.47 grams. The pottery has a black surface on one face and an orange surface on the other it has many small rock and quartz inclusions.",
+  "era": "historical",
+  "license": "CC BY-SA 2.0",
+  "orig_height": 1528,
+  "orig_width": 1520,
+  "page": "anglo-saxon",
+  "path": "images/anglo-saxon/0e180f9cede9.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:A7E4E3_anglo-saxon_pottery_(FindID_99719).jpg",
+  "title": "File:A7E4E3 anglo-saxon pottery (FindID 99719).jpg",
+  "video_ready": false,
+  "year": null
+ },
  "0e1be9fc1ee4": {
   "category": "African American churches in the United States",
   "credit": "https://www.loc.gov/pictures/item/ma0897.photos.076180p",
@@ -146709,6 +146725,22 @@
   "title": "File:Liberty Bonds - Advertising Methods - A NAVY DIRIGIBLE FLYING OVER the Metropolitan Tower, N.Y. Thousands of people attending the opening of the Liberty Bank in Madison Square park watching the big airship - NARA - 45491068 (cropped).jpg",
   "video_ready": true,
   "year": 1917
+ },
+ "80fb3bd55bba": {
+  "category": "Dallas, Texas",
+  "credit": "Own work",
+  "date": "2022-05-29 14:43:06",
+  "description": "Dallas",
+  "era": "modern_event",
+  "license": "CC BY 4.0",
+  "orig_height": 3024,
+  "orig_width": 4032,
+  "page": "texas-unearthed",
+  "path": "images/texas-unearthed/80fb3bd55bba.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Dallas_1087.jpg",
+  "title": "File:Dallas 1087.jpg",
+  "video_ready": true,
+  "year": 2022
  },
  "80fb880b57df": {
   "category": "Carswell Air Force Base",
