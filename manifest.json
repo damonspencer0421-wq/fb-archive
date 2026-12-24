@@ -207482,6 +207482,22 @@
   "video_ready": true,
   "year": 2011
  },
+ "b8003ccdc247": {
+  "category": "History of New York City",
+  "credit": "https://www.christies.com/lotfinder/Lot/maritime-journal-raymond-robert-manuscript-journal-of-6005471-details.aspx (incorrect date for Evacuation Day)",
+  "date": "1783-11-25",
+  "description": "Fort George (New York) leaving ESE Dist\u02d0 1/2 mile; at the evacuation, a watercolour by Robert Raymond (Warrant Officer). A panoramic view of New York on the day of the evacuation 24  [sic] November 1783. Evacuation Day is 25 November 1783.\nShows the flagpole greased and with its halyards cut away.\nTaken from the Maritime Journal of Warrant Officer Robert Raymond RN (1767-1783). commencing, 13 May ",
+  "era": "historical",
+  "license": "Public domain",
+  "orig_height": 1039,
+  "orig_width": 2149,
+  "page": "growing-up-italian",
+  "path": "images/growing-up-italian/b8003ccdc247.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Fort_George,_New_York._Evacuation_24_November_1783_(maritime_journal_of_Robert_Raymond)_092631.jpg",
+  "title": "File:Fort George, New York. Evacuation 24 November 1783 (maritime journal of Robert Raymond) 092631.jpg",
+  "video_ready": false,
+  "year": 1767
+ },
  "b804251deae4": {
   "category": "St. Augustine, Florida",
   "credit": "Own work",
@@ -241862,6 +241878,22 @@
   "title": "File:\"Pvt. Jonathan Hoag...of a chemical battalion, is awarded the Croix de Guerre by General Alphonse Juin, Commanding Gene - NARA - 531182.jpg",
   "video_ready": true,
   "year": 1944
+ },
+ "d5a1e4ac9bea": {
+  "category": "Stagecoaches",
+  "credit": "https://wellcomeimages.org/indexplus/obf_images/c0/98/31ec7b1d49e890615119a90a2b5f.jpg\n\nGallery: https://wellcomeimages.org/indexplus/image/V0039929.html\nWellcome Collection gallery (2018-03-22): https://wellcomecollection.org/works/d4v6p6pb CC-BY-4.0",
+  "date": "",
+  "description": "A horse-drawn carriage is carrying passengers as a crowd of men follow behind, one on a bicycle, each writing on paper with quills. Coloured lithograph.\n\nIconographic Collections",
+  "era": "historical",
+  "license": "CC BY 4.0",
+  "orig_height": 2063,
+  "orig_width": 3543,
+  "page": "texas-frontier-files",
+  "path": "images/texas-frontier-files/d5a1e4ac9bea.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:A_horse-drawn_carriage_is_carrying_passengers_as_a_crowd_of_Wellcome_V0039929.jpg",
+  "title": "File:A horse-drawn carriage is carrying passengers as a crowd of Wellcome V0039929.jpg",
+  "video_ready": true,
+  "year": null
  },
  "d5a25b0f77c6": {
   "category": "Emigration from Italy",

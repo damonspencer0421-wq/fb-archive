@@ -352,11 +352,11 @@
   "wrong_license": 0
  },
  "Anglo-Saxons": {
-  "already_had": 41,
+  "already_had": 42,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "anglo-saxon",
   "too_small": 37,
   "video_ready": 0,
@@ -473,13 +473,13 @@
   "wrong_license": 1
  },
  "Austin, Texas": {
-  "already_had": 56,
+  "already_had": 55,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "lonestar-legacy",
-  "too_small": 15,
+  "too_small": 16,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -1335,10 +1335,10 @@
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "texas-unearthed",
-  "too_small": 32,
-  "video_ready": 1,
+  "too_small": 33,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Dance halls": {
@@ -2057,11 +2057,11 @@
   "wrong_license": 0
  },
  "History of New York City": {
-  "already_had": 20,
+  "already_had": 19,
   "book_scan": 1,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "growing-up-italian",
   "too_small": 50,
   "video_ready": 0,
@@ -2772,13 +2772,13 @@
   "wrong_license": 0
  },
  "Naples": {
-  "already_had": 52,
+  "already_had": 51,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "growing-up-italian",
-  "too_small": 26,
+  "too_small": 27,
   "video_ready": 0,
   "wrong_license": 1
  },
@@ -4158,7 +4158,7 @@
   "wrong_license": 0
  },
  "_era_video_ready": {
-  "historical": 4518,
+  "historical": 4519,
   "modern_event": 4849,
   "site_today": 2709
  }
