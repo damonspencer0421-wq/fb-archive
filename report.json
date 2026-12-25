@@ -473,14 +473,14 @@
   "wrong_license": 1
  },
  "Austin, Texas": {
-  "already_had": 55,
+  "already_had": 56,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "lonestar-legacy",
-  "too_small": 16,
-  "video_ready": 0,
+  "too_small": 14,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "Bakeries": {
@@ -2057,11 +2057,11 @@
   "wrong_license": 0
  },
  "History of New York City": {
-  "already_had": 19,
+  "already_had": 20,
   "book_scan": 1,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "growing-up-italian",
   "too_small": 50,
   "video_ready": 0,
@@ -2323,11 +2323,11 @@
  "Killeen, Texas": {
   "already_had": 35,
   "book_scan": 0,
-  "candidates": 76,
+  "candidates": 77,
   "exists": true,
   "kept": 0,
   "page": "texas-stand-up",
-  "too_small": 41,
+  "too_small": 42,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -2772,13 +2772,13 @@
   "wrong_license": 0
  },
  "Naples": {
-  "already_had": 51,
+  "already_had": 50,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "growing-up-italian",
-  "too_small": 27,
+  "too_small": 28,
   "video_ready": 0,
   "wrong_license": 1
  },
@@ -3025,13 +3025,13 @@
   "wrong_license": 0
  },
  "Palermo": {
-  "already_had": 73,
+  "already_had": 72,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "growing-up-italian",
-  "too_small": 6,
+  "too_small": 7,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -3454,13 +3454,13 @@
   "wrong_license": 0
  },
  "Savannah, Georgia": {
-  "already_had": 64,
+  "already_had": 63,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "georgia",
-  "too_small": 16,
+  "too_small": 17,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -3674,13 +3674,13 @@
   "wrong_license": 0
  },
  "St. Augustine, Florida": {
-  "already_had": 58,
+  "already_had": 57,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "florida",
-  "too_small": 22,
+  "too_small": 23,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -3751,13 +3751,13 @@
   "wrong_license": 0
  },
  "Tampa, Florida": {
-  "already_had": 18,
+  "already_had": 17,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "florida",
-  "too_small": 62,
+  "too_small": 63,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -3971,13 +3971,13 @@
   "wrong_license": 0
  },
  "Tybee Island": {
-  "already_had": 71,
+  "already_had": 69,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "georgia",
-  "too_small": 9,
+  "too_small": 11,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -4160,6 +4160,6 @@
  "_era_video_ready": {
   "historical": 4519,
   "modern_event": 4849,
-  "site_today": 2709
+  "site_today": 2710
  }
 }
