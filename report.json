@@ -473,14 +473,14 @@
   "wrong_license": 1
  },
  "Austin, Texas": {
-  "already_had": 56,
+  "already_had": 57,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "lonestar-legacy",
   "too_small": 14,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Bakeries": {
@@ -1694,13 +1694,13 @@
   "wrong_license": 0
  },
  "Fredericksburg, Texas": {
-  "already_had": 57,
+  "already_had": 56,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "lonestar-legacy",
-  "too_small": 22,
+  "too_small": 23,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -2013,13 +2013,13 @@
   "wrong_license": 0
  },
  "History of Italy": {
-  "already_had": 31,
+  "already_had": 30,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "growing-up-italian",
-  "too_small": 47,
+  "too_small": 48,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -2162,9 +2162,9 @@
   "exists": true,
   "kept": 0,
   "page": "anglo-saxon",
-  "too_small": 63,
+  "too_small": 62,
   "video_ready": 0,
-  "wrong_license": 0
+  "wrong_license": 1
  },
  "Immigrants": {
   "already_had": 35,
@@ -2772,14 +2772,14 @@
   "wrong_license": 0
  },
  "Naples": {
-  "already_had": 50,
+  "already_had": 48,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 2,
   "page": "growing-up-italian",
   "too_small": 28,
-  "video_ready": 0,
+  "video_ready": 2,
   "wrong_license": 1
  },
  "Naval Air Station Corpus Christi": {
@@ -3421,13 +3421,13 @@
   "wrong_license": 0
  },
  "Saloons": {
-  "already_had": 43,
+  "already_had": 42,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "lonestar-legacy",
-  "too_small": 37,
+  "too_small": 38,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -3597,14 +3597,14 @@
   "wrong_license": 0
  },
  "Sicily": {
-  "already_had": 61,
+  "already_had": 54,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 8,
   "page": "growing-up-italian",
   "too_small": 18,
-  "video_ready": 0,
+  "video_ready": 8,
   "wrong_license": 0
  },
  "Silver Springs, Florida": {
@@ -4158,8 +4158,8 @@
   "wrong_license": 0
  },
  "_era_video_ready": {
-  "historical": 4519,
-  "modern_event": 4849,
-  "site_today": 2710
+  "historical": 4521,
+  "modern_event": 4857,
+  "site_today": 2711
  }
 }
