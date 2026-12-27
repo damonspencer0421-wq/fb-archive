@@ -277,7 +277,7 @@
  "Amarillo, Texas": {
   "already_had": 57,
   "book_scan": 0,
-  "candidates": 75,
+  "candidates": 76,
   "exists": true,
   "kept": 0,
   "page": "texas-stand-up",
@@ -396,13 +396,13 @@
   "wrong_license": 0
  },
  "Apalachicola, Florida": {
-  "already_had": 69,
+  "already_had": 68,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "florida",
-  "too_small": 11,
+  "too_small": 12,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -462,14 +462,14 @@
   "wrong_license": 0
  },
  "Augusta, Georgia": {
-  "already_had": 51,
+  "already_had": 49,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "georgia",
-  "too_small": 28,
-  "video_ready": 0,
+  "too_small": 29,
+  "video_ready": 1,
   "wrong_license": 1
  },
  "Austin, Texas": {
@@ -484,14 +484,14 @@
   "wrong_license": 0
  },
  "Bakeries": {
-  "already_had": 51,
+  "already_had": 50,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "growing-up-italian",
   "too_small": 28,
-  "video_ready": 0,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "Banks in Texas": {
@@ -574,9 +574,9 @@
  "Bayeux Tapestry": {
   "already_had": 41,
   "book_scan": 0,
-  "candidates": 57,
+  "candidates": 58,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "anglo-saxon",
   "too_small": 14,
   "video_ready": 0,
@@ -957,14 +957,14 @@
   "wrong_license": 0
  },
  "Cemeteries in Texas": {
-  "already_had": 65,
+  "already_had": 64,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "lonestar-legacy",
   "too_small": 13,
-  "video_ready": 0,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "Cemeteries in West Virginia": {
@@ -1232,13 +1232,13 @@
   "wrong_license": 0
  },
  "Corpus Christi, Texas": {
-  "already_had": 54,
+  "already_had": 53,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "lonestar-legacy",
-  "too_small": 25,
+  "too_small": 26,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -1331,14 +1331,14 @@
   "wrong_license": 0
  },
  "Dallas, Texas": {
-  "already_had": 44,
+  "already_had": 43,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "texas-unearthed",
   "too_small": 33,
-  "video_ready": 0,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "Dance halls": {
@@ -1540,7 +1540,7 @@
   "wrong_license": 0
  },
  "Fishing boats of Italy": {
-  "already_had": 71,
+  "already_had": 70,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
@@ -1548,7 +1548,7 @@
   "page": "growing-up-italian",
   "too_small": 8,
   "video_ready": 0,
-  "wrong_license": 1
+  "wrong_license": 2
  },
  "Florida East Coast Railway": {
   "already_had": 69,
@@ -1727,13 +1727,13 @@
   "wrong_license": 0
  },
  "Galveston, Texas": {
-  "already_had": 50,
+  "already_had": 49,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "lonestar-legacy",
-  "too_small": 30,
+  "too_small": 31,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -1760,13 +1760,13 @@
   "wrong_license": 0
  },
  "Georgia (U.S. state)": {
-  "already_had": 67,
+  "already_had": 49,
   "book_scan": 0,
-  "candidates": 77,
+  "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "georgia",
-  "too_small": 10,
+  "too_small": 31,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -2266,13 +2266,13 @@
   "wrong_license": 0
  },
  "Jefferson, Texas": {
-  "already_had": 76,
+  "already_had": 75,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "lonestar-legacy",
-  "too_small": 4,
+  "too_small": 5,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -2323,11 +2323,11 @@
  "Killeen, Texas": {
   "already_had": 35,
   "book_scan": 0,
-  "candidates": 77,
+  "candidates": 78,
   "exists": true,
   "kept": 0,
   "page": "texas-stand-up",
-  "too_small": 42,
+  "too_small": 43,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -2486,14 +2486,14 @@
   "wrong_license": 0
  },
  "Lubbock, Texas": {
-  "already_had": 60,
+  "already_had": 59,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "lonestar-legacy",
   "too_small": 20,
-  "video_ready": 0,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "MacDill Air Force Base": {
@@ -2772,14 +2772,14 @@
   "wrong_license": 0
  },
  "Naples": {
-  "already_had": 48,
+  "already_had": 50,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 2,
+  "kept": 0,
   "page": "growing-up-italian",
   "too_small": 28,
-  "video_ready": 2,
+  "video_ready": 0,
   "wrong_license": 1
  },
  "Naval Air Station Corpus Christi": {
@@ -2816,14 +2816,14 @@
   "wrong_license": 0
  },
  "New Orleans": {
-  "already_had": 33,
+  "already_had": 11,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 21,
   "page": "louisiana",
-  "too_small": 47,
-  "video_ready": 0,
+  "too_small": 48,
+  "video_ready": 20,
   "wrong_license": 0
  },
  "New York City in the 1930s": {
@@ -3069,13 +3069,13 @@
   "wrong_license": 0
  },
  "Pensacola, Florida": {
-  "already_had": 62,
+  "already_had": 61,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "florida",
-  "too_small": 10,
+  "too_small": 11,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -3388,14 +3388,14 @@
   "wrong_license": 0
  },
  "Runic inscriptions": {
-  "already_had": 39,
+  "already_had": 37,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 8,
   "page": "anglo-saxon",
-  "too_small": 40,
-  "video_ready": 0,
+  "too_small": 34,
+  "video_ready": 5,
   "wrong_license": 0
  },
  "SM-65 Atlas": {
@@ -3597,14 +3597,14 @@
   "wrong_license": 0
  },
  "Sicily": {
-  "already_had": 54,
+  "already_had": 61,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 8,
+  "kept": 1,
   "page": "growing-up-italian",
   "too_small": 18,
-  "video_ready": 8,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Silver Springs, Florida": {
@@ -3674,13 +3674,13 @@
   "wrong_license": 0
  },
  "St. Augustine, Florida": {
-  "already_had": 57,
+  "already_had": 56,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "florida",
-  "too_small": 23,
+  "too_small": 24,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -4159,7 +4159,7 @@
  },
  "_era_video_ready": {
   "historical": 4521,
-  "modern_event": 4857,
-  "site_today": 2711
+  "modern_event": 4874,
+  "site_today": 2724
  }
 }
