@@ -88,13 +88,13 @@
   "wrong_license": 1
  },
  "Abilene, Texas": {
-  "already_had": 56,
+  "already_had": 55,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "texas-stand-up",
-  "too_small": 23,
+  "too_small": 24,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -462,36 +462,36 @@
   "wrong_license": 0
  },
  "Augusta, Georgia": {
-  "already_had": 49,
+  "already_had": 50,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "georgia",
   "too_small": 29,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 1
  },
  "Austin, Texas": {
-  "already_had": 57,
+  "already_had": 56,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "lonestar-legacy",
-  "too_small": 14,
+  "too_small": 15,
   "video_ready": 0,
   "wrong_license": 0
  },
  "Bakeries": {
-  "already_had": 50,
+  "already_had": 51,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "growing-up-italian",
   "too_small": 28,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Banks in Texas": {
@@ -572,11 +572,11 @@
   "wrong_license": 0
  },
  "Bayeux Tapestry": {
-  "already_had": 41,
+  "already_had": 42,
   "book_scan": 0,
   "candidates": 58,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "anglo-saxon",
   "too_small": 14,
   "video_ready": 0,
@@ -957,14 +957,14 @@
   "wrong_license": 0
  },
  "Cemeteries in Texas": {
-  "already_had": 64,
+  "already_had": 65,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "lonestar-legacy",
   "too_small": 13,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Cemeteries in West Virginia": {
@@ -1331,14 +1331,14 @@
   "wrong_license": 0
  },
  "Dallas, Texas": {
-  "already_had": 43,
+  "already_had": 44,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "texas-unearthed",
   "too_small": 33,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Dance halls": {
@@ -1474,13 +1474,13 @@
   "wrong_license": 0
  },
  "Everglades": {
-  "already_had": 78,
+  "already_had": 77,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "florida",
-  "too_small": 2,
+  "too_small": 3,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -1562,13 +1562,13 @@
   "wrong_license": 0
  },
  "Florida Keys": {
-  "already_had": 50,
+  "already_had": 48,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "florida",
-  "too_small": 27,
+  "too_small": 29,
   "video_ready": 0,
   "wrong_license": 3
  },
@@ -2486,14 +2486,14 @@
   "wrong_license": 0
  },
  "Lubbock, Texas": {
-  "already_had": 59,
+  "already_had": 60,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "lonestar-legacy",
   "too_small": 20,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "MacDill Air Force Base": {
@@ -2717,13 +2717,13 @@
   "wrong_license": 0
  },
  "Mobile, Alabama": {
-  "already_had": 46,
+  "already_had": 45,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "alabama",
-  "too_small": 34,
+  "too_small": 35,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -2816,14 +2816,14 @@
   "wrong_license": 0
  },
  "New Orleans": {
-  "already_had": 11,
+  "already_had": 32,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 21,
+  "kept": 0,
   "page": "louisiana",
   "too_small": 48,
-  "video_ready": 20,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "New York City in the 1930s": {
@@ -3388,14 +3388,14 @@
   "wrong_license": 0
  },
  "Runic inscriptions": {
-  "already_had": 37,
+  "already_had": 45,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 8,
+  "kept": 1,
   "page": "anglo-saxon",
-  "too_small": 34,
-  "video_ready": 5,
+  "too_small": 33,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "SM-65 Atlas": {
@@ -3597,11 +3597,11 @@
   "wrong_license": 0
  },
  "Sicily": {
-  "already_had": 61,
+  "already_had": 62,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "growing-up-italian",
   "too_small": 18,
   "video_ready": 0,
@@ -3751,13 +3751,13 @@
   "wrong_license": 0
  },
  "Tampa, Florida": {
-  "already_had": 17,
+  "already_had": 16,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "florida",
-  "too_small": 63,
+  "too_small": 64,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -4059,13 +4059,13 @@
   "wrong_license": 0
  },
  "Waco, Texas": {
-  "already_had": 52,
+  "already_had": 51,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "lonestar-legacy",
-  "too_small": 27,
+  "too_small": 28,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -4158,7 +4158,7 @@
   "wrong_license": 0
  },
  "_era_video_ready": {
-  "historical": 4521,
+  "historical": 4522,
   "modern_event": 4874,
   "site_today": 2724
  }

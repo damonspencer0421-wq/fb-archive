@@ -15863,6 +15863,22 @@
   "video_ready": true,
   "year": 2012
  },
+ "0d5045f76cdb": {
+  "category": "Runic inscriptions",
+  "credit": "Antoine Fran\u00e7ois Pr\u00e9vost, Histoire g\u00e9n\u00e9rale des voyages, Paris, veuve Didot, 1759, t. XV, Boston Public Library. Figure XI. Avis aux relieurs, p. 369. Autres exemplaires, John Carter Brown Library, PDF 414, Getty Research Institute, PDF 414.",
+  "date": "1759",
+  "description": "Inscription on the Windso monument and reindeer pulling a sled. Figure XI, intended for p. 369. The name Windso follows the engraved caption.",
+  "era": "historical",
+  "license": "Public domain",
+  "orig_height": 3853,
+  "orig_width": 2525,
+  "page": "anglo-saxon",
+  "path": "images/anglo-saxon/0d5045f76cdb.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Inscri%C3%A7%C3%A3o_do_monumento_de_Windso_e_rena_atrelada_a_um_tren%C3%B3,_Paris,_1759,_XV,_XI.jpg",
+  "title": "File:Inscri\u00e7\u00e3o do monumento de Windso e rena atrelada a um tren\u00f3, Paris, 1759, XV, XI.jpg",
+  "video_ready": true,
+  "year": 1759
+ },
  "0d5a783f326f": {
   "category": "Abandoned mines",
   "credit": "Own work",
