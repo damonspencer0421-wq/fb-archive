@@ -462,14 +462,14 @@
   "wrong_license": 0
  },
  "Augusta, Georgia": {
-  "already_had": 50,
+  "already_had": 47,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 2,
   "page": "georgia",
-  "too_small": 29,
-  "video_ready": 0,
+  "too_small": 30,
+  "video_ready": 1,
   "wrong_license": 1
  },
  "Austin, Texas": {
@@ -1309,13 +1309,13 @@
   "wrong_license": 0
  },
  "Cowboys": {
-  "already_had": 44,
+  "already_had": 43,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "lonestar-legacy",
-  "too_small": 36,
+  "too_small": 37,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -1544,11 +1544,11 @@
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "growing-up-italian",
   "too_small": 8,
   "video_ready": 0,
-  "wrong_license": 2
+  "wrong_license": 1
  },
  "Florida East Coast Railway": {
   "already_had": 69,
@@ -1738,14 +1738,14 @@
   "wrong_license": 0
  },
  "General stores": {
-  "already_had": 41,
+  "already_had": 40,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "lonestar-legacy",
   "too_small": 39,
-  "video_ready": 0,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "George Washington Carver": {
@@ -2347,10 +2347,10 @@
   "book_scan": 1,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 5,
   "page": "texas-frontier-files",
-  "too_small": 45,
-  "video_ready": 0,
+  "too_small": 40,
+  "video_ready": 5,
   "wrong_license": 0
  },
  "L'Anse aux Meadows": {
@@ -2398,14 +2398,14 @@
   "wrong_license": 0
  },
  "Little Italy, Manhattan": {
-  "already_had": 78,
+  "already_had": 77,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "growing-up-italian",
   "too_small": 2,
-  "video_ready": 0,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "Lockheed U-2": {
@@ -2486,14 +2486,14 @@
   "wrong_license": 0
  },
  "Lubbock, Texas": {
-  "already_had": 60,
+  "already_had": 59,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "lonestar-legacy",
   "too_small": 20,
-  "video_ready": 0,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "MacDill Air Force Base": {
@@ -2596,13 +2596,13 @@
   "wrong_license": 0
  },
  "Marfa, Texas": {
-  "already_had": 69,
+  "already_had": 68,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "lonestar-legacy",
-  "too_small": 11,
+  "too_small": 12,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -2772,7 +2772,7 @@
   "wrong_license": 0
  },
  "Naples": {
-  "already_had": 50,
+  "already_had": 49,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
@@ -2780,7 +2780,7 @@
   "page": "growing-up-italian",
   "too_small": 28,
   "video_ready": 0,
-  "wrong_license": 1
+  "wrong_license": 2
  },
  "Naval Air Station Corpus Christi": {
   "already_had": 75,
@@ -3388,14 +3388,14 @@
   "wrong_license": 0
  },
  "Runic inscriptions": {
-  "already_had": 45,
+  "already_had": 46,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "anglo-saxon",
   "too_small": 33,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "SM-65 Atlas": {
@@ -3454,13 +3454,13 @@
   "wrong_license": 0
  },
  "Savannah, Georgia": {
-  "already_had": 63,
+  "already_had": 61,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "georgia",
-  "too_small": 17,
+  "too_small": 19,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -3751,13 +3751,13 @@
   "wrong_license": 0
  },
  "Tampa, Florida": {
-  "already_had": 16,
+  "already_had": 15,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "florida",
-  "too_small": 64,
+  "too_small": 65,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -4158,8 +4158,8 @@
   "wrong_license": 0
  },
  "_era_video_ready": {
-  "historical": 4522,
-  "modern_event": 4874,
+  "historical": 4523,
+  "modern_event": 4882,
   "site_today": 2724
  }
 }
