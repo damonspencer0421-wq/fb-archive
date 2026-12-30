@@ -462,11 +462,11 @@
   "wrong_license": 0
  },
  "Augusta, Georgia": {
-  "already_had": 47,
+  "already_had": 48,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 2,
+  "kept": 1,
   "page": "georgia",
   "too_small": 30,
   "video_ready": 1,
@@ -1408,14 +1408,14 @@
   "wrong_license": 0
  },
  "El Paso, Texas": {
-  "already_had": 68,
+  "already_had": 61,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 7,
   "page": "lonestar-legacy",
   "too_small": 12,
-  "video_ready": 0,
+  "video_ready": 7,
   "wrong_license": 0
  },
  "Ellis Island": {
@@ -1540,11 +1540,11 @@
   "wrong_license": 0
  },
  "Fishing boats of Italy": {
-  "already_had": 70,
+  "already_had": 71,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "growing-up-italian",
   "too_small": 8,
   "video_ready": 0,
@@ -1738,14 +1738,14 @@
   "wrong_license": 0
  },
  "General stores": {
-  "already_had": 40,
+  "already_had": 41,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "lonestar-legacy",
   "too_small": 39,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "George Washington Carver": {
@@ -2160,11 +2160,11 @@
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "anglo-saxon",
   "too_small": 62,
-  "video_ready": 0,
-  "wrong_license": 1
+  "video_ready": 1,
+  "wrong_license": 0
  },
  "Immigrants": {
   "already_had": 35,
@@ -2233,14 +2233,14 @@
   "wrong_license": 0
  },
  "Jacob Riis": {
-  "already_had": 44,
+  "already_had": 43,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "growing-up-italian",
   "too_small": 35,
-  "video_ready": 0,
+  "video_ready": 1,
   "wrong_license": 0
  },
  "James Baldwin": {
@@ -2343,14 +2343,14 @@
   "wrong_license": 0
  },
  "Kiowa": {
-  "already_had": 34,
+  "already_had": 39,
   "book_scan": 1,
   "candidates": 80,
   "exists": true,
-  "kept": 5,
+  "kept": 0,
   "page": "texas-frontier-files",
   "too_small": 40,
-  "video_ready": 5,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "L'Anse aux Meadows": {
@@ -2398,14 +2398,14 @@
   "wrong_license": 0
  },
  "Little Italy, Manhattan": {
-  "already_had": 77,
+  "already_had": 78,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "growing-up-italian",
   "too_small": 2,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Lockheed U-2": {
@@ -2486,14 +2486,14 @@
   "wrong_license": 0
  },
  "Lubbock, Texas": {
-  "already_had": 59,
+  "already_had": 60,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "lonestar-legacy",
   "too_small": 20,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "MacDill Air Force Base": {
@@ -2776,11 +2776,11 @@
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 1,
   "page": "growing-up-italian",
   "too_small": 28,
   "video_ready": 0,
-  "wrong_license": 2
+  "wrong_license": 1
  },
  "Naval Air Station Corpus Christi": {
   "already_had": 75,
@@ -3982,14 +3982,14 @@
   "wrong_license": 0
  },
  "U.S. Route 66 in Texas": {
-  "already_had": 57,
+  "already_had": 69,
   "book_scan": 0,
-  "candidates": 60,
+  "candidates": 78,
   "exists": true,
-  "kept": 0,
+  "kept": 6,
   "page": "lonestar-legacy",
   "too_small": 3,
-  "video_ready": 0,
+  "video_ready": 6,
   "wrong_license": 0
  },
  "Underground Railroad": {
@@ -4158,8 +4158,8 @@
   "wrong_license": 0
  },
  "_era_video_ready": {
-  "historical": 4523,
-  "modern_event": 4882,
-  "site_today": 2724
+  "historical": 4525,
+  "modern_event": 4895,
+  "site_today": 2725
  }
 }
