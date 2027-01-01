@@ -462,14 +462,14 @@
   "wrong_license": 0
  },
  "Augusta, Georgia": {
-  "already_had": 48,
+  "already_had": 49,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "georgia",
   "too_small": 30,
-  "video_ready": 1,
+  "video_ready": 0,
   "wrong_license": 1
  },
  "Austin, Texas": {
@@ -1529,14 +1529,14 @@
   "wrong_license": 0
  },
  "Farms in Texas": {
-  "already_had": 66,
+  "already_had": 69,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 3,
+  "kept": 0,
   "page": "lonestar-legacy",
   "too_small": 7,
-  "video_ready": 3,
+  "video_ready": 0,
   "wrong_license": 0
  },
  "Fishing boats of Italy": {
@@ -2145,11 +2145,11 @@
   "wrong_license": 0
  },
  "Ida B. Wells": {
-  "already_had": 59,
+  "already_had": 60,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 1,
+  "kept": 0,
   "page": "black-unearthed",
   "too_small": 19,
   "video_ready": 0,
@@ -2189,11 +2189,11 @@
   "wrong_license": 0
  },
  "Intercontinental ballistic missiles": {
-  "already_had": 36,
+  "already_had": 34,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 0,
+  "kept": 2,
   "page": "texas-stand-up",
   "too_small": 29,
   "video_ready": 0,
@@ -2323,11 +2323,11 @@
  "Killeen, Texas": {
   "already_had": 35,
   "book_scan": 0,
-  "candidates": 78,
+  "candidates": 79,
   "exists": true,
   "kept": 0,
   "page": "texas-stand-up",
-  "too_small": 43,
+  "too_small": 44,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -2772,14 +2772,14 @@
   "wrong_license": 0
  },
  "Naples": {
-  "already_had": 48,
+  "already_had": 50,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
-  "kept": 2,
+  "kept": 1,
   "page": "growing-up-italian",
-  "too_small": 28,
-  "video_ready": 2,
+  "too_small": 27,
+  "video_ready": 1,
   "wrong_license": 1
  },
  "Naval Air Station Corpus Christi": {
@@ -3069,13 +3069,13 @@
   "wrong_license": 0
  },
  "Pensacola, Florida": {
-  "already_had": 61,
+  "already_had": 60,
   "book_scan": 0,
   "candidates": 80,
   "exists": true,
   "kept": 0,
   "page": "florida",
-  "too_small": 11,
+  "too_small": 12,
   "video_ready": 0,
   "wrong_license": 0
  },
@@ -4159,7 +4159,7 @@
  },
  "_era_video_ready": {
   "historical": 4525,
-  "modern_event": 4897,
+  "modern_event": 4898,
   "site_today": 2729
  }
 }
